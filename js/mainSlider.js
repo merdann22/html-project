@@ -1,6 +1,6 @@
 const images = [
     {
-        url: "./img/rostov-admiral.png",
+        url: "./img/project/rostov-admiral.png",
         alt: "ROSTOV-ON-DON, ADMIRAL",
         city: "Rostov-on-Don\n LCD admiral",
         apartment: "81 m2",
@@ -8,7 +8,7 @@ const images = [
         repairCost: "Upon request"
     },
     {
-        url: "./img/sochi.png",
+        url: "./img/project/sochi.png",
         alt: "SOCHI THIEVES",
         city: "Sochi\n" + "Thieves",
         apartment: "105 m2",
@@ -16,7 +16,7 @@ const images = [
         repairCost: "Upon request"
     },
     {
-        url: "./img/rostov-patriotic.png",
+        url: "./img/project/rostov-patriotic.png",
         alt: "ROSTOV-ON-DON PATRIOTIC",
         city: "Rostov-on-Don\n" + "Patriotic",
         apartment: "93 m2",
