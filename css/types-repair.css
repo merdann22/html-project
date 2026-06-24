@@ -1,0 +1,84 @@
+.repair-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    h1 {
+        font-family: Yeseva One, serif;
+        text-transform: uppercase;
+        font-size: 20px;
+    }
+
+    .types-repair-cards {
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    .repair-card {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        width: 420px;
+        align-items: center;
+
+            .repair-card-image {
+                position: relative;
+                width: 420px;
+                height: 390px;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+                ul {
+                    position: absolute;
+                    bottom: -50%;
+                    left:50%;
+                    transform: translateX(-50%);
+                    display: flex;
+                    flex-direction: column;
+                    background: white;
+                    width: 280px;
+                    gap: 10px;
+                    padding: 25px;
+                    box-shadow: 10px 10px 20px 0 #00000008;
+
+                    li:first-child {
+                        font-family: Yeseva One, serif;
+                        list-style-type: none;
+                        margin-left: 0;
+                        color: black;
+                        font-size: 21px;
+                    }
+                    li {
+                        font-family: "Nunito Sans", sans-serif;
+                        margin-left: 20px;
+                        color: #959595;
+                        font-size: 13px;
+                    }
+                    li:last-child {
+                        padding-bottom: 50px;
+                    }
+                }
+
+            }
+        button {
+            position: absolute;
+            bottom: -55%;
+            left:10%;
+            font-family: Yeseva One, serif;
+            font-size: 18px;
+            text-transform: uppercase;
+            padding: 20px 40px;
+            color: white;
+            background: #E3B873;
+            box-shadow: 5px 5px 10px 0 #E3B8734D;
+            border: none;
+
+        }
+    }
+}
