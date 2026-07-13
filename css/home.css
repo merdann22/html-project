@@ -63,11 +63,17 @@
 .home-button {
 
     button {
+        cursor: pointer;
         padding: 20px 25px;
         border-radius: 2px;
         font-style: italic;
         color: white;
         font-size: 11px;
+        opacity: 0.9;
+    }
+
+    button:hover {
+        opacity: 1;
     }
 
     button:first-child{

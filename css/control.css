@@ -64,6 +64,12 @@
             left: 50%;
             transform: translate(-50%, -50%);
             z-index: 2;
+            opacity: 0.9;
+            cursor: pointer;
+        }
+
+        svg:hover {
+            opacity: 1;
         }
 
     }
@@ -119,6 +125,12 @@
                  box-shadow: 0 5px 15px #E3B8734D;
                  border:none;
                  text-transform: uppercase;
+                 cursor: pointer;
+                 opacity: 0.9;
+             }
+
+             button:hover {
+                 opacity: 1;
              }
          }
 
