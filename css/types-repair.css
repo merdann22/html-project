@@ -1,4 +1,6 @@
 .repair-container{
+    width: 1440px;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -24,225 +26,270 @@
             gap: 30px;
             z-index: 100;
         }
-    }
+        .repair-card {
+             display: flex;
+             flex-direction: column;
+             position: relative;
+             width: 420px;
+             align-items: center;
 
+             .repair-card-image {
+                 position: relative;
+                 width: 420px;
+                 height: 390px;
 
+                 img {
+                     width: 100%;
+                     height: 100%;
+                     object-fit: cover;
+                 }
 
-    .repair-card {
-        display: flex;
-        flex-direction: column;
-        position: relative;
-        width: 420px;
-        align-items: center;
+                 ul {
+                     position: absolute;
+                     bottom: -50%;
+                     left:50%;
+                     transform: translateX(-50%);
+                     display: flex;
+                     flex-direction: column;
+                     background: white;
+                     width: 280px;
+                     gap: 10px;
+                     padding: 25px;
+                     box-shadow: 10px 10px 20px 0 #00000008;
 
-            .repair-card-image {
-                position: relative;
-                width: 420px;
-                height: 390px;
+                     li {
+                         font-family: "Nunito Sans", sans-serif;
+                         margin-left: 20px;
+                         color: #959595;
+                         font-size: 13px;
+                     }
 
-                img {
-                    width: 100%;
-                    height: 100%;
-                    object-fit: cover;
-                }
+                     li:first-child {
+                         font-family: Yeseva One, serif;
+                         list-style-type: none;
+                         margin-left: 0;
+                         color: black;
+                         font-size: 21px;
+                         margin-bottom: 5px;
+                     }
 
-                ul {
-                    position: absolute;
-                    bottom: -50%;
-                    left:50%;
-                    transform: translateX(-50%);
-                    display: flex;
-                    flex-direction: column;
-                    background: white;
-                    width: 280px;
-                    gap: 10px;
-                    padding: 25px;
-                    box-shadow: 10px 10px 20px 0 #00000008;
+                     li:last-child {
+                         padding-bottom: 50px;
+                     }
+                 }
 
-                    li {
-                        font-family: "Nunito Sans", sans-serif;
-                        margin-left: 20px;
-                        color: #959595;
-                        font-size: 13px;
-                    }
+             }
+             button {
+                 position: absolute;
+                 bottom: -55%;
+                 left:10%;
+                 font-family: Yeseva One, serif;
+                 font-size: 18px;
+                 text-transform: uppercase;
+                 padding: 20px 40px;
+                 color: white;
+                 background: #E3B873;
+                 box-shadow: 5px 5px 10px 0 #E3B8734D;
+                 border: none;
 
-                    li:first-child {
-                        font-family: Yeseva One, serif;
-                        list-style-type: none;
-                        margin-left: 0;
-                        color: black;
-                        font-size: 21px;
-                        margin-bottom: 5px;
-                    }
-
-                    li:last-child {
-                        padding-bottom: 50px;
-                    }
-                }
-
-            }
-        button {
-            position: absolute;
-            bottom: -55%;
-            left:10%;
-            font-family: Yeseva One, serif;
-            font-size: 18px;
-            text-transform: uppercase;
-            padding: 20px 40px;
-            color: white;
-            background: #E3B873;
-            box-shadow: 5px 5px 10px 0 #E3B8734D;
-            border: none;
-
-        }
-    }
-
-    .repair-reviews {
-        display: flex;
-        align-items: center;
-        flex-direction: column;
-        margin-top: 15%;
-
-        div {
-            display: flex;
-            position: relative;
-            justify-content: space-between;
-
-            img {
-                position:absolute;
-                transform: scaleX(-1);
-                top: 0;
-                left: -63%;
-                opacity: 0.2;
-                z-index: -1;
-                filter: grayscale(100%);
-            }
-            .repair-faq, .repair-feedback {
-                margin-top: 200px;
-            }
-
-            .repair-faq {
-                display: flex;
-                flex-direction: column;
-                gap:100px;
-
-                ul{
-                    display: flex;
-                    align-items: center;
-                    list-style: none;
-
-                    li:first-child {
-                        background: #E3B873;
-                        align-items: center;
-                        padding: 10px;
-                        color: white;
-                        font-family: Yeseva One, serif;
-                        border-radius: 100%;
-                        border: 5px solid white;
-                    }
-                    li:last-child {
-                        font-family: "Nunito Sans", sans-serif;
-                        font-size: 14px;
-                        width: 50%;
-                        margin-left: 5px;
-                    }
-                }
-            }
-
-            .repair-feedback {
-                display: flex;
-                flex-direction: column;
-                background: #131313;
-                padding: 10px 20px;
-                align-items: center;
-                text-align: center;
-                color: white;
-                font-family: "Nunito Sans", sans-serif;
-                justify-content: space-around;
-
-                p {
-                    width: 60%;
-                    margin: 0 auto;
-                }
-
-                .input-group {
-                    margin-right: auto;
-
-                    label {
-                        font-family: "Nunito Sans", sans-serif;
-                        font-weight: initial;
-                        font-size: 13px;
-                        color: white;
-                        opacity: 0.5;
-                    }
-
-                    input {
-                        border: none;
-                        background: none;
-                    }
-                }
-
-                .checkBox-repair {
-                    display: flex;
-                    margin-right: auto;
-
-                    label {
-                        font-size: 13px;
-                        color: white;
-                        cursor: pointer;
-                        opacity: 0.9;
-                    }
-                    label:hover {
-                        opacity: 1;
-                    }
-
-                    input {
-                        border: none;
-                        background: none;
-                        margin-right: 5px;
-                    }
-                }
-
-
-
-                button {
-                    margin-left: auto;
-                    border: none;
-                    color: white;
-                    background: #E3B873;
-                    padding: 15px 35px;
-                    opacity: 0.9;
-                    cursor: pointer;
-                    text-transform: uppercase;
-                }
-                button:hover {
-                    opacity: 1;
-                }
-            }
-
-        }
-        .repair-discount {
-            margin-left: auto;
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-
-            div {
-                background: #E3B873;
-                padding: 15px;
-                border: none;
-                border-radius: 100%;
-                margin-right: 10px;
-                margin-left: 20px;
-                margin-top: 20px;
-            }
-
-            p {
-                color: #E3B873;
-                font-family: "Nunito Sans", sans-serif;
-                font-size: 18px;
-                width: 50%;
-            }
+             }
          }
+    }
+
+    .part2 {
+        .repair-reviews {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            margin-top: 15%;
+            margin-bottom: 100px;
+
+             div {
+                 display: flex;
+                 position: relative;
+                 justify-content: space-between;
+
+                 img {
+                     position:absolute;
+                     transform: scaleX(-1);
+                     width: 90%;
+                     height: 90%;
+                     top: 16%;
+                     left: -49%;
+                     opacity: 0.2;
+                     z-index: -1;
+                     filter: grayscale(100%);
+                 }
+                 .repair-faq, .repair-feedback {
+                     margin-top: 200px;
+                 }
+
+                 .repair-faq {
+                     display: flex;
+                     flex-direction: column;
+                     gap:100px;
+
+                     ul{
+                         display: flex;
+                         align-items: center;
+                         list-style: none;
+
+                         li:first-child {
+                             background: #E3B873;
+                             align-items: center;
+                             padding: 10px;
+                             color: white;
+                             font-family: Yeseva One, serif;
+                             border-radius: 100%;
+                             border: 5px solid white;
+                         }
+                         li:last-child {
+                             font-family: "Nunito Sans", sans-serif;
+                             font-size: 14px;
+                             width: 50%;
+                             margin-left: 5px;
+                         }
+                     }
+                 }
+
+                 .repair-feedback {
+                     display: flex;
+                     flex-direction: column;
+                     background: #131313;
+                     padding: 10px 50px;
+                     align-items: center;
+                     text-align: center;
+                     color: white;
+                     font-family: "Nunito Sans", sans-serif;
+                     justify-content: space-around;
+
+                     p {
+                         width: 60%;
+                         margin: 0 auto;
+                     }
+
+                     .input-group {
+                         display: flex;
+                         flex-direction: column;
+                         width: 100%;
+
+                         label {
+                             font-family: "Nunito Sans", sans-serif;
+                             font-size: 13px;
+                             margin-right: auto;
+                             opacity: 0.5;
+                         }
+
+                         input {
+                             padding: 5px 0;
+                             font-size: 14px;
+                             border: none;
+                             border-bottom: 2px solid darkslategray;
+                             outline: none;
+                             transition: all 0.3s ease;
+                             background: none;
+                             color: white;
+                         }
+
+                         input::placeholder {
+                             color: white;
+                             font-family: "Nunito Sans", sans-serif;
+                             font-size: 14px;
+                         }
+                     }
+
+                     .checkBox-repair {
+                         display: flex;
+                         margin-right: auto;
+
+                         label {
+                             font-size: 13px;
+                             color: white;
+                             cursor: pointer;
+                             opacity: 0.9;
+                         }
+                         label:hover {
+                             opacity: 1;
+                         }
+
+                         input {
+                             border: none;
+                             background: none;
+                             margin-right: 5px;
+                         }
+                     }
+
+
+
+                     button {
+                         margin-left: auto;
+                         border: none;
+                         color: white;
+                         background: #E3B873;
+                         padding: 15px 35px;
+                         opacity: 0.9;
+                         cursor: pointer;
+                         text-transform: uppercase;
+                     }
+                     button:hover {
+                         opacity: 1;
+                     }
+                 }
+
+             }
+             .repair-discount {
+                 margin-left: auto;
+                 display: flex;
+                 justify-content: center;
+                 align-items: center;
+                 gap: 20px;
+                 margin-top: 30px;
+
+                 svg {
+                     background: #E3B873;
+                     padding: 15px;
+                     border: none;
+                     border-radius: 100%;
+                 }
+
+                 p {
+                     color: #E3B873;
+                     font-family: "Nunito Sans", sans-serif;
+                     font-size: 18px;
+                     width: 50%;
+                 }
+             }
+         }
+    }
+
+    .part3{
+
+
+        .repair-projects-bg {
+            position: relative;
+            width: 1440px;
+            height: 864px;
+
+            .repair-projects-img-bg {
+                position: absolute;
+                object-fit: cover;
+                width: 100%;
+                height: 100%;
+                z-index: -1;
+            }
+
+            .overlay-repair-pro {
+                position: absolute;
+                background: #131313;
+                width: 100%;
+                height: 100%;
+                opacity: 0.7;
+            }
+        }
+        .repair-projects {
+
+
+
+        }
     }
 }
