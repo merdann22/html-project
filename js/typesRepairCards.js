@@ -37,7 +37,7 @@ const titles = [
     }
 ]
 
-const typesRepair = document.querySelector('.types-repair-cards');
+const typesRepair = document.querySelector('#types-repair-cards');
 
 if (typesRepair) {
     typesRepair.innerHTML = titles.map((item) =>

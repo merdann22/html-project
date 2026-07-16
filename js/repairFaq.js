@@ -17,7 +17,7 @@ let faq = [
     }
 ];
 
-const repairFaq = document.querySelector('.repair-faq');
+const repairFaq = document.querySelector('#repair-faq');
 
 if (repairFaq) {
     repairFaq.innerHTML = faq.map((item) =>
