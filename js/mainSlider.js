@@ -27,7 +27,7 @@ const images = [
 
 let currentIndex = 0;
 
-const titleImg = document.querySelector('.title-images');
+const titleImg = document.querySelector('#title-images');
 
 if (titleImg) {
     titleImg.innerHTML = images.map((item, index) =>
@@ -35,14 +35,14 @@ if (titleImg) {
     ).join('');
 }
 
-const circleImg = document.querySelector('.circles');
+const circleImg = document.querySelector('#circles');
 if (circleImg) {
     circleImg.innerHTML = images.map((item, index) =>
     `<div class="circle ${index === 0 ? 'active' : ''}"></div>`
     ).join('');
 }
 
-const sliderImg = document.querySelector('.project-images');
+const sliderImg = document.querySelector('#project-images');
 if (sliderImg) {
     sliderImg.innerHTML = images.map((item, index) =>
     `<img class="${index === 0 ? 'active' : ''}" src="${item.url}" alt="">`
@@ -53,17 +53,17 @@ function updateContent(index) {
     const project = images[index];
 
     // Заголовки
-    document.querySelectorAll('.title-images h1').forEach((h1, i) => {
+    document.querySelectorAll('#title-images h1').forEach((h1, i) => {
         h1.classList.toggle('active', i === index);
     });
 
     // Кружки
-    document.querySelectorAll('.circles .circle').forEach((circle, i) => {
+    document.querySelectorAll('#circles .circle').forEach((circle, i) => {
         circle.classList.toggle('active', i === index);
     });
 
     // Изображения
-    document.querySelectorAll('.project-images img').forEach((img, i) => {
+    document.querySelectorAll('#project-images img').forEach((img, i) => {
         img.classList.toggle('active', i === index);
         if (i === index) {
             img.src = project.url;
@@ -72,7 +72,7 @@ function updateContent(index) {
     });
 
     // Статистика
-    const statsContainer = document.querySelector('.grid-project-stats');
+    const statsContainer = document.querySelector('#grid-project-stats');
 
     if (statsContainer) {
         // Создаем полностью новую структуру
@@ -109,14 +109,14 @@ document.getElementById('prevBtn')?.addEventListener('click', function() {
 });
 
 // 5. Клики по заголовкам и кружкам
-document.querySelectorAll('.title-images h1').forEach((h1, index) => {
+document.querySelectorAll('#title-images h1').forEach((h1, index) => {
     h1.addEventListener('click', function() {
         currentIndex = index;
         updateContent(currentIndex);
     });
 });
 
-document.querySelectorAll('.circles .circle').forEach((circle, index) => {
+document.querySelectorAll('#circles .circle').forEach((circle, index) => {
     circle.addEventListener('click', function() {
         currentIndex = index;
         updateContent(currentIndex);
