@@ -263,42 +263,40 @@
     }
 
     .part3{
-        margin:auto;
-        position: relative;
 
-        .repair-projects-bg {
-            position: absolute;
+        .repair-projects-container {
+            position: relative;
             width: 1440px;
             height: 864px;
 
+
             .repair-projects-img-bg, .overlay-repair-pro {
                 position: absolute;
-                transform: translate(-25%);
+                left: 0;
+                top: 0;
                 width: 100%;
                 height: 100%;
-            }
-
-            .repair-projects-img-bg {
-                object-fit: cover;
-                z-index: -2;
+                z-index: -1;
             }
 
             .overlay-repair-pro {
                 background: #131313;
                 opacity: 0.7;
             }
+
+            .repair-projects {
+                 padding: 50px;
+
+                 #repair-projects-titles {
+                     display: flex;
+                     flex-direction: column;
+                     justify-content: space-around;
+                     align-items: self-start;
+                 }
+
+             }
         }
 
-        .repair-projects {
-            padding: 50px;
 
-            #repair-projects-titles {
-                display: flex;
-                flex-direction: column;
-                justify-content: space-around;
-                align-items: self-start;
-            }
-
-        }
     }
 }
