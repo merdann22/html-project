@@ -72,7 +72,7 @@ function updateContent(index) {
     });
 
     // Статистика
-    const statsContainer = document.querySelector('#grid-project-stats');
+    const statsContainer = document.getElementById('grid-project-stats');
 
     if (statsContainer) {
         // Создаем полностью новую структуру
