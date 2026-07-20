@@ -30,8 +30,10 @@ if (clientsCards) {
                 </div> 
                 <h1>${item.name}</h1>
             </div>
-            <p>I want to thank the guys for their work. We put your shower part in repair. I am very grateful that I referred to the repair as to my own. Great thanks I express the project 
-                to Georgia for its professionalism and approach.
+            <p>
+            I want to thank the guys for their work. We put your shower part in repair. I am very grateful that I referred to the repair as to my own. Great thanks I express the project to Georgia for its professionalism and approach.
+            </p>
+            <p>
                 The repair process was turned out in terms, faster than anticipated. Team mobile and professional. Works performed qualitatively without comments. Quality satisfied. Prices democratic. I recommend these masters.
             </p>
             <div class="magnitude">
