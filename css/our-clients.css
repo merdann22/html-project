@@ -35,7 +35,7 @@
         width: 380px;
         height: 430px;
         padding: 30px;
-        box-shadow: 0px 10px 50px 0px #0000000A;
+        box-shadow: 0 10px 50px 0 #0000000A;
         position: relative;
 
         .person {
@@ -89,7 +89,7 @@
             gap: 20px;
             border: none;
             background-color: #E3B873;
-            box-shadow: 5px 5px 20px 0px #E3B87380;
+            box-shadow: 5px 5px 20px 0 #E3B87380;
 
             div {
                 display: flex;
