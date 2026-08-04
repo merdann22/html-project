@@ -1,7 +1,7 @@
 .home-container {
     display: flex;
     flex-direction: column;
-    width: 1440px;
+    max-width: 1440px;
     margin: auto;
     height: 800px;
     font-family: Nunito Sans, sans-serif;
@@ -37,7 +37,7 @@
     margin: auto 50px;
     z-index: 3;
     width: 650px;
-    gap: 10px;
+    gap: 30px;
 
     .title {
         font-size: 22px;
@@ -56,11 +56,11 @@
         text-transform: uppercase;
 
     }
-
-
 }
 
 .home-button {
+    display: flex;
+    gap: 10px;
 
     button {
         cursor: pointer;
@@ -71,6 +71,10 @@
         font-size: 11px;
         opacity: 0.9;
     }
+    .home-mobile-button {
+        display: none;
+
+    }
 
     button:hover {
         opacity: 1;
@@ -79,15 +83,42 @@
     button:first-child{
         background: #E3B873;
         box-shadow: 0 5px 15px #E3B8734D;
-        margin-right: 10px;
         border:none;
     }
 
-    button:last-child{
+    button:last-child, .home-mobile-button  {
         background: none;
-        margin-left: 10px;
         border:solid 1px #FFFFFF;
     }
+}
+
+@media (max-width: 768px) {
+
+
+    .grid-home {
+
+        .title:first-child {
+            font-size: 23px;
+        }
+
+        .title:last-child {
+            font-size: 14px;
+        }
+
+        .home-button {
+            flex-direction: column;
+            gap: 30px;
+
+            button:last-child {
+                display: none;
+            }
+
+            .home-mobile-button {
+                display: block;
+            }
+        }
+    }
+
 }
 
 

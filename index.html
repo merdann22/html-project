@@ -2,6 +2,7 @@
 <html lang="en" xmlns="http://www.w3.org/1999/html" xmlns="http://www.w3.org/1999/html">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Repair-Design-Project</title>
     <link rel="stylesheet" href="/css/header.css">
     <link rel="stylesheet" href="/index.css">
@@ -41,7 +42,6 @@
                 <button>REQUEST A CALL</button>
             </div>
         </div>
-
     </header>
     <main>
         <section id="titleHome">
@@ -59,16 +59,17 @@
                         with work time saving up to 45 days and 20% from
                         cost of materials due to the organization of work
                     </p>
-                    <div class="home-text">
-
-                    </div>
                     <div class="home-button">
                         <button>
                             CALCULATE THE COST
                         </button>
+                        <button class="home-mobile-button">
+                            APPLICATION
+                        </button>
                         <button>
                             SUBMIT YOUR APPLICATION
                         </button>
+
                     </div>
                 </div>
                 <div class="home-images-overlay"></div>
@@ -77,6 +78,7 @@
         <section id="projects">
             <div class="project-container">
                 <div class="grid-project">
+
                     <div class="project-info">
                         <h1 class="title">
                             Completed projects
@@ -85,6 +87,7 @@
                             Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction
                             market we have made happy more than 1000 families
                         </p>
+                        <div class="project-images"></div>
                         <div id="grid-project-stats"></div>
                     </div>
 
@@ -104,7 +107,7 @@
                         </button>
                     </div>
                     <div id="title-images"></div>
-                    <div id="project-images"></div>
+                    <div class="project-images"></div>
                 </div>
             </div>
         </section>
@@ -238,6 +241,7 @@
         </section>
         <section id="ourClients">
             <div class="clients-container">
+                <img src="./img/our-clients/black-bg.png" class="bg-image" alt="">
                 <div class="part1">
                     <h1>our clients</h1>
                     <svg width="114" height="29" viewBox="0 0 114 29" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -261,14 +265,74 @@
                     </div>
                 </div>
                 <div class="part2">
+                    <div class="white-bg-images">
+                        <img src="./img/our-clients/white-bg.png" alt="">
+                        <img src="./img/our-clients/white-bg.png" alt="">
+                    </div>
+                    <form>
+                        <h1>have any questions?</h1>
+                        <div class="grid-input-clients">
+                            <div class="input-group">
+                                <label for="name-clients">Name</label>
+                                <input type="text" id="name-clients" placeholder="What is your name:">
+                            </div>
 
+                            <div class="input-group">
+                                <label for="phone-clients">Phone</label>
+                                <input type="tel" id="phone-clients" placeholder="Your phone number:">
+                            </div>
+                            <div class="input-group grid-full">
+                                <label for="question-clients">Question</label>
+                                <input type="text" id="question-clients" placeholder="I want to know:">
+                            </div>
+                        </div>
+                        <div class="checkBox-clients">
+                            <input type="checkbox" id="checked-clients" checked>
+                            <label for="checked-clients">I agree to the processing of personal data</label>
+                        </div>
+                        <button type="submit">Submit</button>
+                    </form>
                 </div>
                 <div class="part3">
+                    <h1>Rostov-on-Don, Nansen St., 239 Shopping Center
+                        Decorum Tel +7 (928) 768 32 29</h1>
+                    <div class="soc-contacts-clients">
+                        <button>
+                            <svg width="16" height="13" viewBox="0 0 16 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2.15006 0.75H13.3501C14.1201 0.75 14.7501 1.38 14.7501 2.15V10.55C14.7501 11.32 14.1201 11.95 13.3501 11.95H2.15006C1.38006 11.95 0.750065 11.32 0.750065 10.55V2.15C0.750065 1.38 1.38006 0.75 2.15006 0.75Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M14.7501 2.15039L7.75006 7.05039L0.750065 2.15039" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        </button>
+                        <button>
+                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.75 0.75H3.75C2.09315 0.75 0.75 2.09315 0.75 3.75V9.75C0.75 11.4069 2.09315 12.75 3.75 12.75H9.75C11.4069 12.75 12.75 11.4069 12.75 9.75V3.75C12.75 2.09315 11.4069 0.75 9.75 0.75Z" stroke="white" stroke-width="1.5"/>
+                                <path d="M9.15002 6.37218C9.22407 6.87153 9.13877 7.38151 8.90627 7.82959C8.67377 8.27767 8.30591 8.64103 7.855 8.86798C7.40408 9.09494 6.89309 9.17394 6.39469 9.09374C5.89629 9.01354 5.43588 8.77823 5.07892 8.42128C4.72197 8.06432 4.48666 7.60391 4.40646 7.10551C4.32626 6.60711 4.40526 6.09612 4.63222 5.64521C4.85917 5.19429 5.22253 4.82643 5.67061 4.59393C6.11869 4.36143 6.62867 4.27613 7.12802 4.35018C7.63737 4.42571 8.10893 4.66306 8.47304 5.02716C8.83714 5.39127 9.07449 5.86283 9.15002 6.37218Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
 
+                    <div class="map-clients">
+                        <img src="./img/our-clients/map.png" alt="">
+                    </div>
                 </div>
-
             </div>
         </section>
+        <header>
+            <div class="header-container">
+                <div class="nav">
+                    <a>IC "Repair Design Project"</a>
+                    <a>HOME</a>
+                    <a>PROJECTS</a>
+                    <a>MEASUREMENT</a>
+                    <a>TEAM</a>
+                    <a>REVIEWS</a>
+                    <a>CONTACTS</a>
+                    <a>+7 (928) 768-32-39</a>
+                    <button>REQUEST A CALL</button>
+                </div>
+            </div>
+
+        </header>
     </main>
     <footer>
 

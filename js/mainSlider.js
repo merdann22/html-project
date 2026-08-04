@@ -42,11 +42,13 @@ if (circleImg) {
     ).join('');
 }
 
-const sliderImg = document.querySelector('#project-images');
+const sliderImg = document.querySelectorAll('.project-images');
 if (sliderImg) {
-    sliderImg.innerHTML = images.map((item, index) =>
-    `<img class="${index === 0 ? 'active' : ''}" src="${item.url}" alt="">`
-    ).join('');
+    sliderImg.forEach(item => {
+        item.innerHTML = images.map((item, index) =>
+            `<img class="${index === 0 ? 'active' : ''}" src="${item.url}" alt="">`
+        ).join('');
+    })
 }
 
 function updateContent(index) {
