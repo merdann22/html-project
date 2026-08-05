@@ -12,7 +12,7 @@ let allTitle = {
         'Eclecticism',
 };
 
-const list = document.getElementById('repair-projects-titles');
+const list = document.querySelector('.repair-projects-titles');
 
 if (list) {
 

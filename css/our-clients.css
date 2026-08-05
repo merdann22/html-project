@@ -128,7 +128,6 @@
     .part2 {
         display: flex;
         position: relative;
-        overflow: hidden;
         height: 600px;
 
 
@@ -233,11 +232,7 @@
                 font-size: 13px;
                 text-transform: uppercase;
                 padding: 20px 80px;
-                opacity: 0.9;
                 cursor: pointer;
-            }
-            button:hover {
-                opacity: 1;
             }
 
         }
@@ -265,10 +260,10 @@
 
         h1 {
             font-family: Yeseva One, serif;
-            font-size: 20px;
+            font-size: clamp(18px, 1vw, 20px);
             text-align: center;
             color: #E3B873;
-            width: 600px;
+            max-width: 600px;
             text-transform: uppercase;
         }
 
@@ -285,7 +280,6 @@
                 border-radius: 100%;
                 width: 30px;
                 height: 30px;
-                opacity: 0.9;
                 cursor: pointer;
             }
 
@@ -310,4 +304,102 @@
             }
         }
     }
+}
+
+@media (max-width: 768px) {
+
+
+    .clients-container {
+        background: #181818;
+        padding:  0 20px;
+
+        img,.bg-image{
+            display: none;
+        }
+
+        .part1 {
+            display: none;
+        }
+
+        .part2 {
+            width: 100%;
+            height: 500px;
+
+            .white-bg-images {
+                display: none;
+            }
+
+            form {
+                width: 100%;
+                top: 0;
+                align-items: start;
+
+                h1 {
+                    margin: auto;
+                    font-size: 20px;
+                }
+
+                .grid-input-clients {
+                    display: flex;
+                    flex-direction: column;
+                    width: 100%;
+
+                    .input-group {
+                        width: 100%;
+                    }
+                }
+
+                .checkBox-clients {
+                    margin: 10px 0;
+                }
+
+                button {
+                    width: 100%;
+                    margin-bottom: 30px;
+                }
+            }
+        }
+
+        .part3 {
+            margin-bottom: 50px;
+            width: 100%;
+
+            .soc-contacts-clients {
+                order: 3;
+            }
+
+            h1 {
+                margin: 0 20px;
+                order: 2;
+            }
+
+            .repair-projects-titles{
+                display: none;
+            }
+
+            .repair-projects-obj {
+                display: flex;
+            }
+
+            .map-clients {
+                position: relative;
+                width: 100%;
+                margin-bottom: 0;
+                height: 250px;
+                order: 1;
+
+                img {
+                    display: block;
+                    position: absolute;
+                    left: -100px;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    z-index: 3;
+                }
+            }
+        }
+    }
+
+
 }

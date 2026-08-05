@@ -64,27 +64,27 @@ function updateContent(index) {
         circle.classList.toggle('active', i === index);
     });
 
-    // Изображения
-    document.querySelectorAll('#project-images img').forEach((img, i) => {
+    // Какая галерея сейчас используется
+    const gallery = window.innerWidth <= 768
+        ? document.querySelector('.mobile-project-images')
+        : document.querySelector('.desktop-project-images');
+
+    // Только у неё меняем active
+    gallery.querySelectorAll('img').forEach((img, i) => {
         img.classList.toggle('active', i === index);
-        if (i === index) {
-            img.src = project.url;
-            img.alt = project.alt;
-        }
     });
 
     // Статистика
-    const statsContainer = document.getElementById('grid-project-stats');
+    const statsContainer = document.querySelector('.grid-project-stats');
 
     if (statsContainer) {
-        // Создаем полностью новую структуру
         statsContainer.innerHTML = `
             <ul>
                 <li>City:</li>
                 <li>${project.city}</li>
             </ul>
             <ul>
-                <li>apartment area:</li>
+                <li>Apartment area:</li>
                 <li>${project.apartment}</li>
             </ul>
             <ul>
@@ -100,15 +100,19 @@ function updateContent(index) {
 }
 
 // 4. Кнопки
-document.getElementById('nextBtn')?.addEventListener('click', function() {
-    currentIndex = (currentIndex + 1) % images.length;
-    updateContent(currentIndex);
-});
+document.querySelectorAll('.nextBtn')?.forEach(btn=> {
+    btn.addEventListener('click', function() {
+        currentIndex = (currentIndex + 1) % images.length;
+        updateContent(currentIndex);
+    });
+})
 
-document.getElementById('prevBtn')?.addEventListener('click', function() {
-    currentIndex = (currentIndex - 1 + images.length) % images.length;
-    updateContent(currentIndex);
-});
+document.querySelectorAll('.prevBtn')?.forEach(btn=> {
+    btn.addEventListener('click', function () {
+        currentIndex = (currentIndex - 1 + images.length) % images.length;
+        updateContent(currentIndex);
+    });
+})
 
 // 5. Клики по заголовкам и кружкам
 document.querySelectorAll('#title-images h1').forEach((h1, index) => {

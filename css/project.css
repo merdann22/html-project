@@ -5,7 +5,7 @@ section:nth-child(2) {
     font-family: Nova One, sans-serif;
     margin: auto;
     max-width: 1440px;
-    padding: 100px;
+    padding: 100px ;
     color: white;
 }
 
@@ -26,11 +26,11 @@ section:nth-child(2) {
     align-items: start;
     gap:30px;
 
-    .project-images {
+    .project-images, .mobile-image-button {
         display: none;
     }
 
-    #grid-project-stats {
+    .grid-project-stats {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 40px;
@@ -69,8 +69,8 @@ section:nth-child(2) {
         color: #E3B873;
     }
 
-    .title:last-child {
-        font-size: 14px;
+    p {
+        font-size: clamp(11px, 2vw, 14px);
     }
 }
 
@@ -150,12 +150,14 @@ section:nth-child(2) {
 
 .project-images {
     grid-area: project-images;
+
     display: flex;
 
     & img {
-        width: 670px;
-        height: 480px;
         display: none;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4/3;
     }
 
     & .active {
@@ -170,6 +172,11 @@ section:nth-child(2) {
 
 @media (max-width: 768px) {
 
+    .project-container {
+        padding: 20px;
+    }
+
+
     .grid-project {
         display: flex;
         flex-direction: column;
@@ -183,19 +190,41 @@ section:nth-child(2) {
             align-items: center;
             text-align: center;
 
+
+
+            .project-wrapper {
+                position: relative;
+
+                .project-images {
+                    position: relative;
+                }
+
+                .mobile-image-button {
+                    display: flex;
+                    justify-content: space-between;
+                    position: absolute;
+                    top: 50%;
+                    width: 100%;
+                    z-index: 2;
+
+                    button {
+                        background: #E3B873;
+                        align-items: center;
+                        border-radius: 100%;
+                        margin: 0 10px;
+                        border: none;
+                        width: 36px;
+                        height: 36px;
+                    }
+                }
+            }
             #grid-project-stats {
                 width: 100%;
-
             }
-
 
             .project-images {
                 display: block;
 
-                & img {
-                    min-width: 340px;
-                    min-height: 240px;
-                }
             }
         }
 
