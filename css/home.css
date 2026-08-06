@@ -3,6 +3,7 @@
     flex-direction: column;
     max-width: 1440px;
     padding: 50px 100px;
+    margin: 0 auto;
     max-height: 800px;
     min-height: 470px;
     font-family: Nunito Sans, sans-serif;
@@ -34,9 +35,9 @@
 
 .grid-home {
     display: grid;
-    margin: auto 0;
     z-index: 3;
     max-width: 650px;
+    margin: auto 10%;
     gap: 30px;
 
     h1 {
@@ -102,6 +103,8 @@
     }
 
     .grid-home {
+        max-width: 100%;
+        margin: auto 0;
 
         .title:first-child {
             font-size: 23px;
