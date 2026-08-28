@@ -45,27 +45,25 @@ section:nth-child(2) {
             font-family: Yeseva One, serif;
             text-transform: uppercase;
             color: #E3B873;
-            font-size: 18px;
+            font-size: clamp(14px, 2vw, 18px);
         }
         li:last-child {
             height: 2rem;
             max-width: 100px;
-            font-size: 13px;
+            font-size: clamp(11px, 2vw, 13px);
         }
     }
 
     .title {
         line-height: 191%;
         max-width: 75%;
-        
     }
 
     .title:first-child {
         font-family: Yeseva One, serif;
         line-height: 139%;
-        font-size: 27px;
+        font-size: clamp(22px, 2vw, 27px);
         max-width: 250px;
-
         text-transform: uppercase;
         color: #E3B873;
     }
@@ -192,6 +190,12 @@ section:nth-child(2) {
             text-align: center;
 
 
+            ul {
+                li:last-child {
+                    line-height: 136%;
+                    letter-spacing: 0;
+                }
+            }
 
             .project-wrapper {
                 position: relative;
