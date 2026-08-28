@@ -1,11 +1,10 @@
 header, footer {
-    background: #131313;
+    background: #181818;
     display: flex;
     align-items: center;
     font-family: Nunito Sans, sans-serif;
     text-transform: uppercase;
     height: 85px;
-
 
 }
 
@@ -23,10 +22,12 @@ header, footer {
 
     a {
         color: #ffffff;
+        cursor: pointer;
     }
 
     a:first-of-type {
         color: #E3B873;
+        cursor: auto;
     }
 
     a:last-of-type {
@@ -57,6 +58,7 @@ header, footer {
     button:hover {
          opacity: 1;
      }
+
 }
 
 @media (max-width: 768px) {
@@ -68,8 +70,7 @@ header, footer {
     header {
 
         .nav {
-            justify-content: space-between;
-            padding: 0 50px;
+            justify-content: space-around;
 
             a {
                 display: none;

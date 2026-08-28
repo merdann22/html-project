@@ -19,7 +19,7 @@
         position: absolute;
         height: 50%;
         width: 100%;
-        background: linear-gradient(to bottom, #131313 60%,white 40%);
+        background: linear-gradient(to bottom, #181818 60%,white 40%);
         z-index: -1;
     }
 
@@ -177,8 +177,12 @@
     .control-container {
         padding: 20px;
         margin-bottom: 50px;
-        background:  #131313;
+        background:  #181818;
         gap:30px;
+
+        .control-video {
+            margin-bottom: 0;
+        }
 
         .img-control {
 
