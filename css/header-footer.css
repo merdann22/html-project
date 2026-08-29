@@ -50,15 +50,7 @@ header, footer {
         padding: 12px 20px;
         box-shadow: 0 5px 15px #E3B87333;
         cursor: pointer;
-        opacity: 0.9;
-
-
     }
-
-    button:hover {
-         opacity: 1;
-     }
-
 }
 
 @media (max-width: 768px) {

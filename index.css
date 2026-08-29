@@ -13,4 +13,8 @@ body {
     header:last-child {
         height: 130px;
     };
+
+    button:hover {
+        filter:brightness(1.05);
+    }
 }
