@@ -21,5 +21,8 @@ const repairFaq = document.getElementById('repair-faq');
 
 if (repairFaq) {
     repairFaq.innerHTML = faq.map((item) =>
-        `<ul><li>${item.id}</li> <li>${item.description}</li></ul>`).join('');
+        `<ul class="flex list-none items-center">
+            <li class="items-center rounded-full border-[5px] border-white bg-gold p-[10px] font-yeseva text-white">${item.id}</li>
+            <li class="ml-[5px] w-1/2 font-nunito text-[14px]">${item.description}</li>
+        </ul>`).join('');
 }

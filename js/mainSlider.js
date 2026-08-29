@@ -31,14 +31,14 @@ const titleImg = document.querySelector('#title-images');
 
 if (titleImg) {
     titleImg.innerHTML = images.map((item, index) =>
-        `<h1 class="${index === 0 ? 'active' : ''}">${item.alt}</h1>`
+        `<h1 class="cursor-pointer font-yeseva text-[14px] uppercase text-white opacity-30 [&.active]:text-gold [&.active]:underline [&.active]:decoration-gold [&.active]:underline-offset-[10px] [&.active]:opacity-100 ${index === 0 ? 'active' : ''}">${item.alt}</h1>`
     ).join('');
 }
 
 const circleImg = document.querySelector('#circles');
 if (circleImg) {
     circleImg.innerHTML = images.map((item, index) =>
-    `<div class="circle ${index === 0 ? 'active' : ''}"></div>`
+    `<div class="circle mx-[10px] block h-[10px] w-[10px] cursor-pointer rounded-full bg-white opacity-30 [&.active]:opacity-100 ${index === 0 ? 'active' : ''}"></div>`
     ).join('');
 }
 
@@ -46,7 +46,7 @@ const sliderImg = document.querySelectorAll('.project-images');
 if (sliderImg) {
     sliderImg.forEach(item => {
         item.innerHTML = images.map((item, index) =>
-            `<img class="${index === 0 ? 'active' : ''}" src="${item.url}" alt="">`
+            `<img class="hidden aspect-[4/3] h-auto w-full [&.active]:block ${index === 0 ? 'active' : ''}" src="${item.url}" alt="">`
         ).join('');
     })
 }
@@ -79,21 +79,21 @@ function updateContent(index) {
 
     if (statsContainer) {
         statsContainer.innerHTML = `
-            <ul>
-                <li>City:</li>
-                <li>${project.city}</li>
+            <ul class="list-none leading-[161%]">
+                <li class="font-yeseva text-[clamp(14px,2vw,18px)] uppercase text-gold">City:</li>
+                <li class="h-8 max-w-[100px] text-[clamp(11px,2vw,13px)] max-md:leading-[136%] max-md:tracking-normal">${project.city}</li>
             </ul>
-            <ul>
-                <li>Apartment area:</li>
-                <li>${project.apartment}</li>
+            <ul class="list-none leading-[161%]">
+                <li class="font-yeseva text-[clamp(14px,2vw,18px)] uppercase text-gold">Apartment area:</li>
+                <li class="h-8 max-w-[100px] text-[clamp(11px,2vw,13px)] max-md:leading-[136%] max-md:tracking-normal">${project.apartment}</li>
             </ul>
-            <ul>
-                <li>Repair time:</li>
-                <li>${project.repairTime}</li>
+            <ul class="list-none leading-[161%]">
+                <li class="font-yeseva text-[clamp(14px,2vw,18px)] uppercase text-gold">Repair time:</li>
+                <li class="h-8 max-w-[100px] text-[clamp(11px,2vw,13px)] max-md:leading-[136%] max-md:tracking-normal">${project.repairTime}</li>
             </ul>
-            <ul>
-                <li>Repair Cost:</li>
-                <li>${project.repairCost}</li>
+            <ul class="list-none leading-[161%]">
+                <li class="font-yeseva text-[clamp(14px,2vw,18px)] uppercase text-gold">Repair Cost:</li>
+                <li class="h-8 max-w-[100px] text-[clamp(11px,2vw,13px)] max-md:leading-[136%] max-md:tracking-normal">${project.repairCost}</li>
             </ul>
         `;
     }
