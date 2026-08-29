@@ -4,13 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Repair-Design-Project</title>
-    <link rel="stylesheet" href="/css/header-footer.css">
-    <link rel="stylesheet" href="/index.css">
-    <link rel="stylesheet" href="/css/home.css">
-    <link rel="stylesheet" href="/css/project.css">
-    <link rel="stylesheet" href="/css/control.css">
-    <link rel="stylesheet" href="/css/types-repair.css">
-    <link rel="stylesheet" href="/css/our-clients.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#E3B873',
+                        dark: '#181818',
+                        muted: '#959595',
+                        ink: '#363636',
+                    },
+                    fontFamily: {
+                        yeseva: ['"Yeseva One"', 'serif'],
+                        nunito: ['"Nunito Sans"', 'sans-serif'],
+                    },
+                    maxWidth: {
+                        page: '1440px',
+                    },
+                    width: {
+                        page: '1440px',
+                    },
+                },
+            },
+        }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,119 +45,119 @@
     <script defer src="./js/repairImages.js"></script>
     <script defer src="./js/clientsCards.js"></script>
 </head>
-<body>
-    <header>
-        <div class="header-container">
-            <div class="nav">
-                <a>IC "Repair Design Project"</a>
-                <a>HOME</a>
-                <a>PROJECTS</a>
-                <a>MEASUREMENT</a>
-                <a>TEAM</a>
-                <a>REVIEWS</a>
-                <a>CONTACTS</a>
-                <a>+7 (928) 768-32-39</a>
-                <button>REQUEST A CALL</button>
+<body class="font-[initial] font-normal leading-[normal]">
+    <header class="flex h-[85px] items-center bg-dark font-nunito uppercase">
+        <div class="mx-auto w-page">
+            <div class="flex cursor-default items-center justify-around text-[11px]">
+                <a class="cursor-auto text-gold">IC "Repair Design Project"</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">HOME</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">PROJECTS</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">MEASUREMENT</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">TEAM</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">REVIEWS</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">CONTACTS</a>
+                <a class="cursor-pointer text-gold underline decoration-gold max-md:text-white max-md:no-underline">+7 (928) 768-32-39</a>
+                <button class="cursor-pointer rounded-[2px] bg-gold px-5 py-3 text-[11px] italic text-white shadow-[0_5px_15px_#E3B87333] max-md:hidden">REQUEST A CALL</button>
             </div>
         </div>
     </header>
     <main>
-        <section id="titleHome">
-            <div class="home-container">
-                <img src="img/home.png" alt="Фон" class="home-bg-image">
-                <div class="grid-home">
-                    <h1 class="title">
+        <section id="titleHome" class="relative">
+            <div class="mx-auto box-content flex max-h-[800px] min-h-[470px] max-w-page flex-col px-[100px] py-[50px] font-nunito max-md:p-5">
+                <img src="img/home.png" alt="Фон" class="absolute left-0 top-0 z-[1] h-full w-full object-cover">
+                <div class="z-[3] mx-[10%] my-auto grid max-w-[650px] gap-[30px] max-md:mx-0 max-md:max-w-full">
+                    <h1 class="font-yeseva text-[40px] uppercase leading-[133%] text-white max-md:text-[23px]">
                         Turnkey Repair in the
                         city of
-                        <span>Rostov-on-Don</span>
+                        <span class="text-gold">Rostov-on-Don</span>
                     </h1>
 
-                    <p class="title">
+                    <p class="text-[clamp(14px,2vw,22px)] leading-[164%] text-white">
                         Get ready-made turnkey repairs on time
                         with work time saving up to 45 days and 20% from
                         cost of materials due to the organization of work
                     </p>
-                    <div class="home-button">
-                        <button>
+                    <div class="flex gap-[10px] max-md:flex-col max-md:gap-[30px]">
+                        <button class="cursor-pointer rounded-[2px] bg-gold px-[25px] py-5 text-[11px] italic text-white shadow-[0_5px_15px_#E3B8734D]">
                             CALCULATE THE COST
                         </button>
-                        <button class="home-mobile-button">
+                        <button class="hidden cursor-pointer rounded-[2px] border border-white px-[25px] py-5 text-[11px] italic text-white max-md:block">
                             APPLICATION
                         </button>
-                        <button>
+                        <button class="cursor-pointer rounded-[2px] border border-white px-[25px] py-5 text-[11px] italic text-white max-md:hidden">
                             SUBMIT YOUR APPLICATION
                         </button>
 
                     </div>
                 </div>
-                <div class="home-images-overlay"></div>
+                <div class="absolute left-0 top-0 z-[2] h-full w-full bg-black/70"></div>
             </div>
         </section>
-        <section id="projects">
-            <div class="project-container">
-                <div class="grid-project">
+        <section id="projects" class="relative bg-dark">
+            <div class="mx-auto max-w-page p-[100px] text-white max-md:p-5">
+                <div class="grid grid-cols-2 [grid-template-rows:minmax(50px,auto)_1fr_minmax(30px,auto)] max-md:flex max-md:flex-col">
 
-                    <div class="project-info">
-                        <h1 class="title">
+                    <div class="col-start-1 row-start-2 flex flex-col items-start gap-[30px] max-md:items-center max-md:text-center">
+                        <h1 class="max-w-[250px] font-yeseva text-[clamp(22px,2vw,27px)] uppercase leading-[139%] text-gold">
                             Completed projects
                         </h1>
-                        <p class="title">
+                        <p class="max-w-[75%] text-[clamp(11px,2vw,14px)] leading-[191%]">
                             Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction
                             market we have made happy more than 1000 families
                         </p>
-                        <div class="project-wrapper">
-                            <div class="project-images mobile-project-images"></div>
-                            <div class="mobile-image-button">
-                                <button class="prevBtn">
+                        <div class="relative max-md:w-full">
+                            <div class="project-images mobile-project-images hidden max-md:relative max-md:block"></div>
+                            <div class="absolute top-1/2 z-[2] hidden w-full -translate-y-1/2 justify-between max-md:flex">
+                                <button class="prevBtn mx-[10px] flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-gold">
                                     <svg width="8" height="13" viewBox="0 0 8 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M6.00917 11.4868L0.530372 6.00854L6.00917 0.53026L6.79126 1.31227L2.09455 6.00854L6.79126 10.7048L6.00917 11.4868Z" fill="white" stroke="white" stroke-width="0.75"/>
                                     </svg>
                                 </button>
-                                <button class="nextBtn">
+                                <button class="nextBtn mx-[10px] flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-gold">
                                     <svg width="8" height="13" viewBox="0 0 8 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                                         <path fill-rule="evenodd" clip-rule="evenodd" d="M1.31248 0.530273L6.79128 6.00855L1.31248 11.4868L0.530396 10.7048L5.22711 6.00855L0.530396 1.31229L1.31248 0.530273Z" fill="white" stroke="white" stroke-width="0.75"/>
                                     </svg>
                                 </button>
                             </div>
                         </div>
-                        <div class="grid-project-stats"></div>
+                        <div class="grid-project-stats grid grid-cols-2 gap-10 text-start max-md:w-full"></div>
                     </div>
 
-                    <div class="nav-circle">
-                        <button class="prevBtn">
+                    <div class="col-start-1 row-start-3 flex gap-5 max-md:hidden">
+                        <button class="prevBtn cursor-pointer">
                             <svg width="42" height="14" viewBox="0 0 42 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M6.63807 13.2761L2.29917e-05 6.63808L6.63807 3.80641e-05L7.58563 0.947606L1.89516 6.63808L7.58563 12.3286L6.63807 13.2761Z" fill="white"/>
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M0.947579 5.96828L41.4556 5.96829L41.4556 7.30835L0.947578 7.30834L0.947579 5.96828Z" fill="white"/>
                             </svg>
                         </button>
-                        <div id="circles"></div>
-                        <button class="nextBtn">
+                        <div id="circles" class="flex items-center"></div>
+                        <button class="nextBtn cursor-pointer">
                             <svg width="42" height="14" viewBox="0 0 42 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M34.8175 0L41.4556 6.63804L34.8175 13.2761L33.87 12.3285L39.5604 6.63804L33.87 0.947567L34.8175 0Z" fill="white"/>
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M40.508 7.30784L-1.17152e-07 7.30784L0 5.96777L40.508 5.96778L40.508 7.30784Z" fill="white"/>
                             </svg>
                         </button>
                     </div>
-                    <div id="title-images"></div>
-                    <div class="project-images desktop-project-images"></div>
+                    <div id="title-images" class="col-start-2 row-start-1 mb-[50px] flex flex-row items-end gap-5 max-md:hidden"></div>
+                    <div class="project-images desktop-project-images col-start-2 row-start-2 row-span-2 flex max-md:hidden"></div>
                 </div>
             </div>
         </section>
-        <section id="control">
-            <div class="control-container">
-                <div class="control-video">
-                    <div class="bg-color"></div>
-                    <h1>online control</h1>
+        <section id="control" class="relative">
+            <div class="flex flex-col items-center gap-[30px] px-[100px] py-[50px] max-md:mb-[50px] max-md:bg-dark max-md:p-5">
+                <div class="mb-[30px] flex w-full flex-col items-center gap-5 max-md:mb-0">
+                    <div class="absolute left-0 top-0 -z-[1] h-1/2 w-full bg-[linear-gradient(to_bottom,#181818_60%,white_40%)]"></div>
+                    <h1 class="text-[clamp(22px,2vw,20px)] uppercase text-white">online control</h1>
                     <svg  width="114" height="28" viewBox="0 0 114 28" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <rect y="13.0198" width="32" height="1.54334" rx="0.771672" fill="#E3B873"/>
                         <rect x="82" y="13.0198" width="32" height="1.54334" rx="0.771672" fill="#E3B873"/>
                         <path d="M73.8506 8.97329L49.7301 0.0370698C49.4216 -0.0769362 49.0788 0.0808222 48.965 0.389589C48.9648 0.389839 48.9648 0.390089 48.9645 0.390339L46.2944 7.65847C46.1809 7.96724 46.3392 8.30976 46.6479 8.42326H46.6484L49.4443 9.44982L48.8283 11.1282C48.715 11.4369 48.8733 11.7789 49.1821 11.8924L54.7748 13.9458L54.3638 15.0646C53.9903 16.0667 54.3388 17.1947 55.2129 17.811V20.8512H47.1969C46.8089 19.9641 46.0149 19.3201 45.0666 19.1236V17.8725C45.0666 17.5435 44.8001 17.2767 44.4708 17.2767H42.0689C41.7399 17.2767 41.4731 17.5435 41.4731 17.8725V27.4043C41.4731 27.7335 41.7399 28.0001 42.0689 28.0001H44.4708C44.8001 28.0001 45.0666 27.7335 45.0666 27.4043V26.1535C46.0149 25.9567 46.8089 25.3129 47.1969 24.4256H55.2129V25.0214C55.2129 26.0084 56.0129 26.8087 57 26.8087C57.987 26.8087 58.7873 26.0084 58.7873 25.0214V18.4218C59.3288 18.1533 59.7471 17.6875 59.9556 17.12L60.3666 16.0012L65.3999 17.848C65.4657 17.8723 65.5349 17.8845 65.6049 17.8845C65.8547 17.8845 66.0782 17.7288 66.1645 17.4942L66.3877 16.886C68.3263 17.2507 70.1934 15.9749 70.5579 14.0366C70.6927 13.3203 70.6052 12.58 70.3072 11.915L73.9186 10.0606C74.2114 9.91059 74.3271 9.55157 74.1771 9.25881C74.1091 9.1258 73.9936 9.0233 73.8536 8.97154L73.8506 8.97329ZM56.4042 18.3538L56.8975 18.5326C57.122 18.6131 57.3575 18.6593 57.5957 18.6696V20.8512H56.4042V18.3538ZM43.8753 26.8087H42.6647V18.4683H43.8753V26.8087ZM46.2581 23.2343C46.2571 23.9913 45.7801 24.6661 45.0666 24.9196V20.3574C45.7801 20.6107 46.2571 21.2854 46.2581 22.0427V23.2343ZM47.4682 22.0427H57.5957V23.2343H47.4682V22.0427ZM57 25.6172C56.6709 25.6172 56.4042 25.3504 56.4042 25.0214V24.4256H57.5957V25.0214C57.5957 25.3504 57.329 25.6172 57 25.6172ZM59.2483 15.5909L58.8373 16.7097C58.6103 17.3267 57.926 17.6433 57.3085 17.4167L56.1879 17.0062C55.5704 16.7795 55.2534 16.0949 55.4801 15.4771C55.4801 15.4771 55.4801 15.4771 55.4801 15.4769L55.8914 14.3588L58.9111 15.4674L59.2483 15.5909ZM65.2517 16.5262L50.1519 10.9814L50.5631 9.86259L59.5106 13.1483C59.7224 13.2253 59.9599 13.177 60.1246 13.023L61.7965 11.4492L66.4837 13.1708L65.2517 16.5262ZM69.2796 14.1978C68.9021 15.2156 67.8868 15.8517 66.8065 15.7469L67.727 13.2393L69.2306 12.465C69.4659 13.0155 69.4834 13.635 69.2796 14.1978ZM67.2688 12.138C67.2373 12.1407 67.206 12.1462 67.1753 12.1545L61.8637 10.2041C61.652 10.1264 61.4145 10.1746 61.2499 10.3291L59.5761 11.9032L47.6182 7.51197L49.8768 1.36214L72.167 9.62033L67.2688 12.138Z" fill="#E3B873"/>
                         <path d="M53.1287 7.91113L52.6033 9.33106M55.4185 8.75116L54.893 10.1711M57.6405 9.57764L57.115 10.9976" stroke="#E3B873" stroke-linecap="round"/>
                     </svg>
-                    <div class="img-control">
-                        <img src="img/online-control.png" alt="online-control">
-                        <div class="overlay-control"></div>
-                        <div class="play-video">
+                    <div class="relative aspect-video h-[430px] w-auto shadow-[0_20px_50px_0_#00000026] max-md:h-full max-md:w-full max-md:shadow-none">
+                        <img src="img/online-control.png" alt="online-control" class="absolute h-full w-full object-cover">
+                        <div class="absolute left-0 top-0 z-[1] h-full w-full bg-black opacity-80"></div>
+                        <div class="absolute left-1/2 top-1/2 z-[2] flex h-[85px] w-[85px] -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-gold opacity-90 hover:opacity-100 max-md:h-[37px] max-md:w-[37px] [&>svg]:ml-[5px] [&>svg]:h-7 [&>svg]:w-7 max-md:[&>svg]:ml-[2px] max-md:[&>svg]:h-3 max-md:[&>svg]:w-3">
                             <svg width="21" height="25" viewBox="0 0 21 25" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M21 12.1243L-1.88258e-07 24.2486L8.71687e-07 -8.8656e-05L21 12.1243Z" fill="white"/>
                             </svg>
@@ -151,112 +169,112 @@
                 <svg width="55" height="2" viewBox="0 0 55 2" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect width="55" height="1.54334" rx="0.771672" fill="#E3B873"/>
                 </svg>
-                <div class="text-control">
-                    <p>
+                <div class="flex w-auto flex-col items-center text-center font-nunito text-ink max-md:w-full max-md:text-white">
+                    <p class="mb-[100px] max-w-[680px] text-[clamp(11px,2vw,18px)] leading-[205%] max-md:m-0">
                         At each facility, a camera is installed that broadcasts the progress of work on the clock. At any time, you can go to our website and monitor the progress of work in your apartment. You can watch the live broadcast from one of our facilities!
                         Leave a request below and you will receive a link to the broadcast.
                     </p>
-                    <form action="">
-                        <div class="input-group">
-                            <label class="input-label" for="name">Name</label>
-                            <input id="name" type="text" class="input-line" placeholder="What's your name:">
+                    <form action="" class="flex items-center justify-center gap-[50px] text-center max-md:relative max-md:w-full max-md:flex-col max-md:gap-5">
+                        <div class="relative box-content flex h-[50px] border-b border-[#3636364D] max-md:mt-10 max-md:w-full max-md:border-white">
+                            <label class="absolute text-[14px] text-ink opacity-50 max-md:text-white" for="name">Name</label>
+                            <input id="name" type="text" class="w-[207px] border-none bg-transparent pt-5 text-[clamp(14px,2vw,16px)] text-ink outline-none placeholder:font-nunito placeholder:text-[#757575] max-md:w-full max-md:text-white max-md:placeholder:text-white" placeholder="What's your name:">
                         </div>
 
-                        <div class="input-group">
-                            <label class="input-label" for="phone">Phone</label>
-                            <input id="phone" type="tel" class="input-line" placeholder="Your phone number:">
+                        <div class="relative box-content flex h-[50px] border-b border-[#3636364D] max-md:mt-10 max-md:w-full max-md:border-white">
+                            <label class="absolute text-[14px] text-ink opacity-50 max-md:text-white" for="phone">Phone</label>
+                            <input id="phone" type="tel" class="w-[207px] border-none bg-transparent pt-5 text-[clamp(14px,2vw,16px)] text-ink outline-none placeholder:font-nunito placeholder:text-[#757575] max-md:w-full max-md:text-white max-md:placeholder:text-white" placeholder="Your phone number:">
                         </div>
-                        <div class="checkBox-control">
-                            <input type="checkbox" id="subscribe-control2" checked>
-                            <label for="subscribe-control2">I agree to the processing of personal data</label>
+                        <div class="hidden gap-[10px] text-[14px] max-md:mb-[50px] max-md:flex max-md:items-center">
+                            <input type="checkbox" id="subscribe-control2" class="h-[18px] w-[18px] cursor-pointer accent-gold" checked>
+                            <label for="subscribe-control2" class="cursor-pointer text-white">I agree to the processing of personal data</label>
                         </div>
-                        <button type="submit">Submit</button>
+                        <button type="submit" class="h-[50px] w-[200px] cursor-pointer rounded-[2px] bg-gold text-[13px] uppercase text-white shadow-[0_5px_15px_#E3B8734D] max-md:absolute max-md:bottom-[-45px] max-md:left-1/2 max-md:w-full max-md:-translate-x-1/2">Submit</button>
                     </form>
-                    <div class="checkBox-control">
-                        <input type="checkbox" id="subscribe-control1" checked>
-                        <label for="subscribe-control1">I agree to the processing of personal data</label>
+                    <div class="mt-10 flex justify-center gap-[10px] text-[14px] max-md:hidden">
+                        <input type="checkbox" id="subscribe-control1" class="h-[18px] w-[18px] cursor-pointer accent-gold" checked>
+                        <label for="subscribe-control1" class="cursor-pointer text-ink">I agree to the processing of personal data</label>
                     </div>
 
                 </div>
 
             </div>
         </section>
-        <section id="typeRepair">
-            <div class="repair-container">
-                <div class="part1">
-                    <h1>types of repair</h1>
+        <section id="typeRepair" class="relative">
+            <div class="mx-auto flex max-w-page flex-col items-center justify-center gap-[30px] max-md:w-full">
+                <div class="flex w-full flex-col items-center justify-center gap-5 max-md:mb-[200px] max-md:w-[90%]">
+                    <h1 class="font-yeseva text-[20px] uppercase">types of repair</h1>
                     <svg width="114" height="28" viewBox="0 0 114 28" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <rect y="12.9998" width="32" height="1.54334" rx="0.771672" fill="#E3B873"/>
                         <rect x="82" y="12.9998" width="32" height="1.54334" rx="0.771672" fill="#E3B873"/>
                         <path d="M67.405 21.1434C66.8234 20.7342 66.1523 20.5144 65.4744 20.4785C62.9194 18.8054 61.2457 17.5495 60.2686 16.5724L57.2669 13.5707L59.0884 11.5318C59.4336 11.7267 59.8044 11.8551 60.1753 11.908C60.4551 11.9546 60.6417 11.9546 60.8283 11.9546C61.2014 11.9546 61.2947 11.9546 61.6679 12.2811C61.4813 12.4211 61.388 12.6543 61.388 12.8875C61.388 13.1207 61.4813 13.4006 61.6679 13.5871L63.3004 15.2197C63.5336 15.4995 63.9067 15.6394 64.2799 15.6394C64.6531 15.6394 65.0262 15.4995 65.2594 15.173L68.5711 11.8613C68.851 11.6281 68.9909 11.255 68.9909 10.8818C68.9909 10.5087 68.851 10.1822 68.5711 9.90232L66.9386 8.26979C66.752 8.08324 66.5188 7.98993 66.2855 7.98993C66.0523 7.98993 65.8191 8.12986 65.6325 8.26979C65.2593 7.94331 65.2593 7.85 65.2593 7.47684C65.2593 7.29028 65.2593 7.05705 65.166 6.77719C65.0727 6.12416 64.7463 5.4712 64.2332 4.9581L62.554 3.27894C61.5745 2.29944 61.1081 1.83302 59.8487 1.2733C57.1434 0.013935 54.3915 0.24717 50.3801 2.06626C50.1469 2.15956 50.0536 2.34612 50.1003 2.57935C50.1469 2.81258 50.3335 2.95251 50.5667 2.95251H51.173C53.2253 2.95251 54.2981 2.95251 56.1639 4.81823C56.9808 5.63518 57.0044 6.88782 56.2724 7.80944C56.1738 7.82431 56.0987 7.86859 56.0239 7.94331L53.952 10.2559L52.3858 8.68963C50.6643 6.96817 49.4535 5.33946 48.5216 3.5259C48.4726 2.60821 48.1044 1.74961 47.4416 1.0868C46.6487 0.293904 45.5293 -0.0792603 44.4098 0.0140445C44.2699 0.0606695 44.13 0.153974 44.0833 0.247279C43.99 0.387209 43.99 0.573763 44.0833 0.713693L45.3893 3.04587C45.1095 3.65222 44.4564 4.02538 43.8035 3.97876L42.4508 1.73983C42.4042 1.5999 42.2176 1.50659 42.0776 1.50659C41.9377 1.45997 41.7978 1.55322 41.7045 1.69315C40.585 3.3723 41.0048 5.61118 42.684 6.77724C43.2625 7.19047 43.9143 7.42026 44.5743 7.46738C44.5817 7.4705 44.5887 7.47432 44.5963 7.47689C46.4154 8.40977 48.0479 9.62246 49.7737 11.3483L51.4796 13.0154L41.5646 24.082C41.1914 24.4551 41.0049 24.9682 41.0049 25.4813C41.0049 25.9944 41.1914 26.4608 41.5646 26.8339L42.2176 27.487C42.5908 27.8134 43.0572 28 43.5236 28C43.99 28 44.5031 27.8135 44.8763 27.4403L54.78 16.3546L57.6565 19.2311C58.6351 20.2097 59.893 21.9332 61.5699 24.4481C61.63 25.3458 61.9973 26.1839 62.6474 26.8339C63.347 27.5336 64.2799 27.9067 65.2594 27.9067C65.3993 27.9067 65.5393 27.9067 65.6326 27.9067C65.7725 27.9067 65.9124 27.8134 66.0057 27.6735C66.099 27.5336 66.099 27.347 66.0057 27.2071L64.6531 24.9216C64.9795 24.3153 65.5859 23.9421 66.2856 23.9887L67.5916 26.2276C67.6382 26.3675 67.8248 26.4608 67.9647 26.4608C68.1513 26.4142 68.2912 26.3675 68.3845 26.2276C69.5039 24.5484 69.0375 22.3095 67.405 21.1434ZM56.7703 4.07201C55.2777 2.62608 54.1583 2.15962 52.8989 2.01969C55.5576 1.18011 57.5166 1.22673 59.4756 2.11299C60.595 2.57941 60.9682 2.95257 61.9477 3.93208L63.6269 5.61123C64 5.9844 64.2332 6.45081 64.2799 6.91723C64.3265 7.15046 64.3265 7.33702 64.3265 7.47695C64.3265 7.99004 64.3731 8.36315 64.9329 8.92287C65.1194 9.10942 65.3993 9.20273 65.6325 9.20273C65.9124 9.20273 66.1456 9.10942 66.2855 8.92287L67.9181 10.5554C68.0114 10.6487 68.058 10.742 68.058 10.8819C68.058 11.0218 68.0114 11.1151 67.9181 11.2084L64.6064 14.5201C64.4198 14.7066 64.14 14.7066 63.9534 14.5201L62.3208 12.8875C62.5074 12.7476 62.6007 12.5144 62.5541 12.2345C62.5541 12.0013 62.4608 11.7214 62.2742 11.5349C61.7145 10.9751 61.3413 10.9285 60.8283 10.9285C60.6884 10.9285 60.5018 10.9285 60.2686 10.8819C59.7555 10.8353 59.3357 10.602 58.9626 10.2289L56.9569 8.22322C57.983 6.96391 57.8898 5.19145 56.7703 4.07201ZM42.1243 2.95257L43.1038 4.63173C43.1971 4.77166 43.3371 4.86496 43.477 4.86496H43.7102C44.783 4.91159 45.7625 4.35187 46.229 3.41904L46.3223 3.1858C46.4156 3.04587 46.4156 2.90594 46.3223 2.76601L45.2961 0.993553C45.8558 1.08686 46.3689 1.36672 46.7887 1.78651C47.2696 2.30747 47.5775 2.96634 47.5957 3.67408C47.5867 3.70999 47.5816 3.74864 47.5816 3.7922C47.5816 4.00822 47.5555 4.21893 47.5072 4.42205C47.3313 5.09743 46.9094 5.68628 46.3222 6.07776C45.3893 6.6841 44.13 6.6841 43.1971 6.03113C42.2176 5.33137 41.7978 4.07201 42.1243 2.95257ZM50.4268 10.6953C49.0275 9.24941 47.6282 8.12997 46.1356 7.24371C46.3688 7.15041 46.6487 7.01048 46.8819 6.87055C47.5815 6.40413 48.0479 5.79773 48.3278 5.05146C49.214 6.54406 50.3334 7.94336 51.7327 9.34266L53.3348 10.9447L52.0785 12.347L50.4268 10.6953ZM44.2233 26.7406C43.8501 27.1138 43.2438 27.1604 42.8706 26.7873L42.2176 26.1809C42.031 25.9944 41.9377 25.7611 41.9377 25.5279C41.9377 25.248 42.031 25.0148 42.2642 24.7816L42.5284 24.4861L43.1971 25.1548C43.2904 25.2481 43.3836 25.2947 43.5236 25.2947C43.6635 25.2947 43.7568 25.2481 43.85 25.1548C44.0366 24.9682 44.0366 24.6884 43.85 24.5018L43.1447 23.7964L43.7611 23.1068L44.5031 23.8487C44.5964 23.942 44.6896 23.9887 44.8296 23.9887C44.9695 23.9887 45.0628 23.942 45.156 23.8487C45.3426 23.6622 45.3426 23.3823 45.156 23.1957L44.3776 22.4172L56.3751 8.99415L58.3341 10.9532L56.4093 13.1067C56.3543 13.13 56.3057 13.1656 56.2572 13.2141L54.3915 15.313C54.3382 15.3663 54.3007 15.4273 54.2779 15.4914L44.2233 26.7406ZM55.4182 15.6401L56.6947 14.2113L59.7088 17.2254C60.5484 18.1116 61.9943 19.231 64.0932 20.6303C63.8134 20.7236 63.5335 20.8636 63.2537 21.0501C62.675 21.4118 62.2651 21.914 61.9795 22.4691C61.9753 22.477 61.9714 22.4851 61.9673 22.4931C61.9503 22.5265 61.9338 22.5601 61.9178 22.5938C61.8948 22.6417 61.8729 22.69 61.852 22.7389C61.8376 22.772 61.8234 22.805 61.8099 22.8383C61.808 22.8431 61.8061 22.848 61.8042 22.8528C61.7895 22.8893 61.7749 22.9258 61.7611 22.9625C61.4962 22.5739 61.2413 22.2072 60.9961 21.8618L61.6212 21.2367C61.8077 21.0502 61.8077 20.7703 61.6212 20.5837C61.4346 20.3972 61.1548 20.3972 60.9682 20.5837L60.4482 21.1037C60.2543 20.8407 60.0671 20.5926 59.8865 20.3593L60.3152 19.9307C60.5017 19.7441 60.5017 19.4643 60.3152 19.2777C60.1286 19.0911 59.8488 19.0911 59.6622 19.2777L59.3061 19.6337C58.9633 19.2206 58.6471 18.8689 58.3562 18.578L55.4182 15.6401ZM67.918 24.9682L66.9385 23.289C66.8452 23.1491 66.7053 23.0558 66.5653 23.0558H66.3321C65.2593 22.9625 64.2798 23.5689 63.8134 24.5017L63.7201 24.7349C63.6268 24.8749 63.6268 25.0148 63.7201 25.1547L64.7462 26.9272C64.1865 26.8339 63.6734 26.554 63.2536 26.1342C62.7818 25.6231 62.4769 24.9793 62.4482 24.2869C62.4562 24.2528 62.4606 24.2162 62.4606 24.1752C62.4606 23.5843 62.6482 23.0311 62.9752 22.5625C63.176 22.283 63.4273 22.0383 63.72 21.8431C64.1864 21.5166 64.6995 21.3767 65.2592 21.3767C65.819 21.3767 66.3787 21.5632 66.8451 21.8898C67.8248 22.5894 68.2446 23.8487 67.918 24.9682Z" fill="#E3B873"/>
                     </svg>
-                    <div class="types-repair-cards"></div>
+                    <div class="types-repair-cards flex w-full flex-row gap-[30px] max-md:flex-col max-md:gap-[300px]"></div>
                 </div>
-                <div class="part2">
-                    <div class="repair-reviews">
-                        <div>
-                            <img src="./img/types-repair/white-home.png" alt="">
-                            <div id="repair-faq"></div>
-                            <form class="repair-feedback">
-                                <p>Leave a request for free
+                <div class="max-md:hidden">
+                    <div class="flex flex-col items-center py-[50px]">
+                        <div class="relative flex justify-between">
+                            <img src="./img/types-repair/white-home.png" alt="" class="absolute -z-[1] left-[-49%] top-[16%] h-[90%] w-[90%] -scale-x-100 opacity-20 grayscale">
+                            <div id="repair-faq" class="mt-[200px] flex flex-col gap-[100px]"></div>
+                            <form class="mt-[200px] flex flex-col items-center justify-around bg-dark px-[50px] py-[10px] text-center font-nunito text-white">
+                                <p class="mx-auto w-[60%]">Leave a request for free
                                     departure of the measurer</p>
-                                <div class="input-group">
-                                    <label for="name-feedback">Name</label>
-                                    <input id="name-feedback" type="text" name="name" placeholder="What is your name:" required>
+                                <div class="flex w-full flex-col">
+                                    <label for="name-feedback" class="mr-auto font-nunito text-[13px] opacity-50">Name</label>
+                                    <input id="name-feedback" type="text" name="name" class="border-none border-b border-b-[darkslategray] bg-transparent py-[5px] text-[14px] text-white outline-none transition-all duration-300 placeholder:font-nunito placeholder:text-[14px] placeholder:text-white" placeholder="What is your name:" required>
                                 </div>
-                                <div class="input-group">
-                                    <label for="phone-feedback">Phone</label>
-                                    <input id="phone-feedback" type="tel" name="phone" placeholder="Your phone number:" required>
+                                <div class="flex w-full flex-col">
+                                    <label for="phone-feedback" class="mr-auto font-nunito text-[13px] opacity-50">Phone</label>
+                                    <input id="phone-feedback" type="tel" name="phone" class="border-none border-b border-b-[darkslategray] bg-transparent py-[5px] text-[14px] text-white outline-none transition-all duration-300 placeholder:font-nunito placeholder:text-[14px] placeholder:text-white" placeholder="Your phone number:" required>
                                 </div>
-                                <div class="input-group">
-                                    <label for="email-feedback">Email</label>
-                                    <input id="email-feedback" type="email" name="email" placeholder="Your email" required>
+                                <div class="flex w-full flex-col">
+                                    <label for="email-feedback" class="mr-auto font-nunito text-[13px] opacity-50">Email</label>
+                                    <input id="email-feedback" type="email" name="email" class="border-none border-b border-b-[darkslategray] bg-transparent py-[5px] text-[14px] text-white outline-none transition-all duration-300 placeholder:font-nunito placeholder:text-[14px] placeholder:text-white" placeholder="Your email" required>
                                 </div>
-                                <div class="checkBox-repair">
-                                    <input type="checkbox" id="subscribe" name="subscribe" checked>
-                                    <label for="subscribe">I agree to the processing of personal data</label>
+                                <div class="mr-auto flex">
+                                    <input type="checkbox" id="subscribe" name="subscribe" class="mr-[5px] border-none bg-transparent" checked>
+                                    <label for="subscribe" class="cursor-pointer text-[13px] text-white opacity-90 hover:opacity-100">I agree to the processing of personal data</label>
                                 </div>
-                                <button type="submit">Call the measurer</button>
+                                <button type="submit" class="ml-auto cursor-pointer bg-gold px-[35px] py-[15px] uppercase text-white">Call the measurer</button>
                             </form>
                         </div>
-                        <div class="repair-discount">
+                        <div class="ml-auto mt-[30px] flex items-center justify-start gap-5 [&>svg]:box-content [&>svg]:rounded-full [&>svg]:bg-gold [&>svg]:p-[15px]">
                             <svg width="41" height="34" viewBox="0 0 41 34" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M20.4394 23.8976C20.8176 23.8976 21.1269 24.1967 21.1269 24.5685V25.8927C21.1269 26.2645 20.8176 26.5636 20.4394 26.5636C20.0613 26.5635 19.7528 26.2644 19.7528 25.8927V24.5685C19.7528 24.1968 20.0613 23.8977 20.4394 23.8976Z" fill="white" stroke="white" stroke-width="0.1"/>
                                 <path d="M23.934 0.0570068C23.9961 0.0657377 25.3225 0.2603 26.6391 1.26892C27.9932 2.30638 28.6822 3.68478 29.0111 5.02087C31.0209 5.82847 32.8233 7.10912 34.2318 8.73669C35.6948 10.4273 36.7064 12.4617 37.1576 14.6195L37.1586 14.6234H38.7836L38.9193 14.6293C39.2327 14.6592 39.5236 14.7929 39.7494 15.0131C40.0076 15.2647 40.1497 15.5999 40.1498 15.9564V21.2562C40.1498 21.9927 39.5359 22.5892 38.7836 22.5892H36.2953C34.6318 26.2958 31.2731 29.152 27.0971 30.1537L26.7768 31.6107C26.5757 32.5256 25.7341 33.1877 24.7768 33.1879H21.7982C20.6717 33.1877 19.7526 32.2942 19.7523 31.1927V30.5385H13.6459C12.9649 30.5385 12.2847 30.4868 11.6147 30.389V31.1927C11.6145 32.2943 10.6955 33.1879 9.56876 33.1879H6.85782C6.19429 33.1877 5.57016 32.874 5.18887 32.347C3.98359 30.6814 0.0502156 24.6711 0.0502014 17.2816C0.0502014 13.9838 1.29956 10.8227 3.56876 8.38123C5.71922 6.06777 8.61514 4.5775 11.7631 4.15173C12.3094 2.17247 14.1654 0.71228 16.3637 0.71228C18.5143 0.712416 20.3349 2.11082 20.9242 4.02478H23.1498V0.721069C23.1498 0.526039 23.2365 0.340587 23.3871 0.213257C23.5376 0.08606 23.7377 0.0297219 23.934 0.0570068ZM24.5238 6.68298C24.5237 7.05466 24.2145 7.35388 23.8363 7.35388C23.4584 7.35368 23.15 7.05453 23.1498 6.68298V5.36658H21.1264C21.1255 5.81144 21.057 6.25146 20.9291 6.67419H21.1195C21.4975 6.6744 21.806 6.97346 21.8061 7.34509C21.8061 7.71677 21.4976 8.01579 21.1195 8.01599H11.6078C11.2296 8.01599 10.9203 7.71689 10.9203 7.34509C10.9204 6.97333 11.2296 6.67419 11.6078 6.67419H11.7963C11.6846 6.30454 11.6199 5.92142 11.6049 5.53357C8.90999 5.97557 6.44025 7.28891 4.58633 9.28357C2.54687 11.4777 1.42422 14.3182 1.42422 17.2816C1.42427 24.2734 5.16403 29.9874 6.31094 31.5726C6.43644 31.7462 6.63533 31.846 6.85782 31.8461H9.56876C9.94026 31.8461 10.2404 31.5519 10.2406 31.1927V24.5677C10.2409 24.1961 10.5501 23.8969 10.9281 23.8969C11.3061 23.897 11.6144 24.1962 11.6147 24.5677V29.0306C12.283 29.1394 12.964 29.1967 13.6459 29.1967H19.7523V28.5424C19.7525 28.1707 20.0617 27.8715 20.4398 27.8715C20.8179 27.8716 21.1262 28.1707 21.1264 28.5424V31.1927C21.1266 31.5518 21.4269 31.846 21.7982 31.8461H24.7768C25.0919 31.8459 25.3672 31.6278 25.433 31.3295L26.9506 24.4271C27.0306 24.0642 27.3966 23.835 27.766 23.9125C28.1359 23.99 28.3733 24.3459 28.2934 24.7094L27.4213 28.6742C32.2855 27.224 35.7741 22.932 36.0414 17.9095C36.0611 17.5383 36.3856 17.2552 36.7631 17.2738C37.1408 17.2929 37.4333 17.6076 37.4135 17.9789C37.3534 19.1083 37.1458 20.2038 36.81 21.2474H38.7758V15.9652H37.1488C36.505 15.9653 35.9425 15.513 35.8119 14.8881C35.4068 12.9505 34.4977 11.1233 33.183 9.60388C32.0977 8.34973 30.7518 7.32486 29.2523 6.59998C29.2703 6.8577 29.2797 7.10732 29.2797 7.34509C29.2797 7.71689 28.9704 8.01599 28.5922 8.01599C28.2142 8.01579 27.9057 7.71677 27.9057 7.34509C27.9056 5.35894 27.3408 4.02949 26.6293 3.14197C25.9436 2.28673 25.1184 1.839 24.5238 1.60974V6.68298ZM16.3637 2.05408C14.4936 2.05408 12.9742 3.5375 12.974 5.35779C12.974 5.81266 13.0721 6.26087 13.2563 6.67419L19.4701 6.67419C19.6544 6.26101 19.7523 5.81269 19.7523 5.35779C19.7522 3.5377 18.2335 2.05428 16.3637 2.05408Z" fill="white" stroke="white" stroke-width="0.1"/>
                                 <path d="M30.6625 13.2987C31.8436 13.2989 32.9098 14.0049 33.3129 15.0594C33.4461 15.4077 33.2636 15.7947 32.9086 15.9237C32.8299 15.9523 32.7489 15.9657 32.6693 15.9657C32.3916 15.9657 32.1292 15.7996 32.0258 15.5292C31.8234 14.9998 31.2764 14.6407 30.6625 14.6405C30.0484 14.6405 29.5008 14.9996 29.2982 15.5292C29.1654 15.8767 28.7699 16.0526 28.4154 15.9237C28.0604 15.7947 27.8779 15.4078 28.0111 15.0594C28.4146 14.0047 29.4812 13.2987 30.6625 13.2987Z" fill="white" stroke="white" stroke-width="0.1"/>
                                 <path d="M16.3634 11.6427C16.7416 11.6428 17.05 11.9419 17.05 12.3136V12.34C18.0126 12.4378 18.8543 12.7385 19.4591 13.1749C20.0732 13.6181 20.4473 14.2041 20.4474 14.8595C20.4474 15.2313 20.1381 15.5304 19.7599 15.5304C19.3819 15.5302 19.0734 15.2312 19.0734 14.8595C19.0733 14.6312 18.8759 14.375 18.505 14.1534C18.1487 13.9406 17.6449 13.7687 17.05 13.6915V16.7697C17.8199 16.982 18.6602 17.2527 19.3117 17.6945C19.9757 18.1448 20.4473 18.7759 20.4474 19.7032C20.4474 20.3588 20.0734 20.9456 19.4591 21.3888C18.8543 21.8252 18.0125 22.125 17.05 22.2228V22.2501C17.0498 22.6217 16.7415 22.9209 16.3634 22.921C15.9853 22.921 15.6761 22.6218 15.6759 22.2501V22.2228C14.7137 22.1249 13.8724 21.825 13.2677 21.3888C12.6534 20.9456 12.2794 20.3588 12.2794 19.7032C12.2797 19.3317 12.588 19.0325 12.966 19.0323C13.344 19.0323 13.6532 19.3316 13.6535 19.7032C13.6535 19.9317 13.8507 20.1886 14.2218 20.4103C14.578 20.6229 15.0814 20.7931 15.6759 20.8702V17.7921C14.9062 17.5798 14.0664 17.3099 13.4152 16.8683C12.7511 16.4179 12.2794 15.787 12.2794 14.8595C12.2795 14.204 12.6535 13.6181 13.2677 13.1749C13.8725 12.7386 14.7136 12.4378 15.6759 12.34V12.3136C15.6759 11.9418 15.9852 11.6427 16.3634 11.6427ZM17.05 20.8702C17.6448 20.7931 18.1487 20.623 18.505 20.4103C18.8761 20.1887 19.0734 19.9317 19.0734 19.7032C19.0733 19.3815 18.9437 19.1168 18.6203 18.8712C18.3021 18.6298 17.7977 18.4091 17.05 18.1769V20.8702ZM15.6759 13.6915C15.0812 13.7687 14.578 13.9407 14.2218 14.1534C13.8508 14.375 13.6536 14.6311 13.6535 14.8595C13.6535 15.1816 13.7827 15.4468 14.1066 15.6925C14.4246 15.9338 14.9288 16.1527 15.6759 16.3849V13.6915Z" fill="white" stroke="white" stroke-width="0.1"/>
                             </svg>
-                            <p>Help save 10 - 20% of the
+                            <p class="w-1/2 font-nunito text-[18px] text-gold">Help save 10 - 20% of the
                                 cost of materials</p>
                         </div>
                     </div>
                 </div>
-                <div class="part3">
-                    <div class="repair-projects-container">
+                <div class="my-[100px] w-full max-md:m-0">
+                    <div class="relative mx-auto box-border h-[min(864px,60vw)] w-full max-w-page bg-dark max-md:h-auto max-md:pb-[52px] [&_*]:box-border">
 
-                        <img class="repair-projects-img-bg" src="./img/types-repair/img-repair-projects/repair-projects1.png"  alt="">
-                        <div class="overlay-repair-pro"></div>
+                        <img class="absolute left-0 top-0 z-0 h-full w-full object-cover max-md:hidden" src="./img/types-repair/img-repair-projects/repair-projects1.png"  alt="">
+                        <div class="absolute left-0 top-0 z-0 h-full w-full bg-[linear-gradient(109.8deg,rgba(0,0,0,0.75)_0%,rgba(0,0,0,0.9)_100%)] max-md:hidden"></div>
 
-                        <div class="repair-projects">
-                            <div class="repair-projects-titles"></div>
-                            <div class="repair-wrapper">
-                                <div class="mobile-repair">
-                                    <div class="mobile-repair-button">
-                                        <button class="prevRepairBtn">
+                        <div class="relative z-[1] grid h-full grid-cols-1 items-start p-[100px] pt-[138px] max-[1200px]:p-10 max-[1200px]:pt-20 max-[1024px]:p-[30px] max-[1024px]:pt-[60px] max-md:flex max-md:h-auto max-md:w-full max-md:flex-col max-md:items-stretch max-md:p-0">
+                            <div class="repair-projects-titles flex flex-col max-md:items-center max-md:bg-white max-md:px-[18px] max-md:pb-[calc(24px+(100vw-36px)*0.3559)] max-md:mb-[calc((100vw-36px)*-0.3559)]"></div>
+                            <div class="absolute left-[40.76%] right-[7.1%] top-0 flex h-full max-md:static max-md:h-auto max-md:w-full max-md:px-[18px]">
+                                <div class="hidden w-full max-md:relative max-md:block">
+                                    <div class="absolute top-1/2 z-[2] flex w-full -translate-y-1/2 items-center justify-between">
+                                        <button class="prevRepairBtn mx-[13px] flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-gold">
                                             <svg width="8" height="13" viewBox="0 0 8 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M6.00917 11.4868L0.530372 6.00854L6.00917 0.53026L6.79126 1.31227L2.09455 6.00854L6.79126 10.7048L6.00917 11.4868Z" fill="white" stroke="white" stroke-width="0.75"/>
                                             </svg>
                                         </button>
-                                        <button class="nextRepairBtn">
+                                        <button class="nextRepairBtn mx-[13px] flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-gold">
                                             <svg width="8" height="13" viewBox="0 0 8 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M1.31248 0.530273L6.79128 6.00855L1.31248 11.4868L0.530396 10.7048L5.22711 6.00855L0.530396 1.31229L1.31248 0.530273Z" fill="white" stroke="white" stroke-width="0.75"/>
                                             </svg>
                                         </button>
                                     </div>
-                                    <div class="repair-slider-container"></div>
+                                    <div class="repair-slider-container relative aspect-[340/242] w-full overflow-hidden"></div>
                                 </div>
 
-                                <div class="desktop-repair-images"></div>
+                                <div class="desktop-repair-images relative h-full w-full max-md:hidden"></div>
                             </div>
                         </div>
                     </div>
@@ -264,11 +282,11 @@
                 </div>
             </div>
         </section>
-        <section id="ourClients">
-            <div class="clients-container">
-                <img src="./img/our-clients/black-bg.png" class="bg-image" alt="">
-                <div class="part1">
-                    <h1>our clients</h1>
+        <section id="ourClients" class="relative">
+            <div class="relative flex flex-col overflow-hidden bg-[linear-gradient(to_bottom,#fff_52%,#181818_48%)] max-md:bg-dark max-md:bg-none max-md:px-5">
+                <img src="./img/our-clients/black-bg.png" class="absolute bottom-0 left-1/2 z-[1] max-w-page -translate-x-1/2 opacity-20 max-md:hidden" alt="">
+                <div class="mx-auto flex max-w-page flex-col items-center gap-5 max-md:hidden">
+                    <h1 class="font-yeseva text-[20px] uppercase">our clients</h1>
                     <svg width="114" height="29" viewBox="0 0 114 29" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <rect y="13.0996" width="32" height="1.54334" rx="0.771672" fill="#E3B873"/>
                         <rect x="82" y="13.0996" width="32" height="1.54334" rx="0.771672" fill="#E3B873"/>
@@ -285,50 +303,50 @@
                         <path d="M47.8002 4.10948C49.3353 2.77366 50.3118 2.1591 52.1513 1.44085C54.1027 0.678913 55.423 0.499988 57.5435 0.5" stroke="#E3B873" stroke-linecap="round"/>
                         <path d="M68.404 21.598C67.2627 23.3782 65.137 25.1163 63.4083 26.0708C61.5744 27.0833 59.6096 27.6539 56.9925 27.7902" stroke="#E3B873" stroke-linecap="round"/>
                     </svg>
-                    <p>80% of our customers recommend us to their friends and family.</p>
-                    <div id="clients-cards">
+                    <p class="m-auto font-nunito text-[18px]">80% of our customers recommend us to their friends and family.</p>
+                    <div id="clients-cards" class="mb-[100px] flex gap-[50px]">
                     </div>
                 </div>
-                <div class="part2">
-                    <div class="white-bg-images">
-                        <img src="./img/our-clients/white-bg.png" alt="">
-                        <img src="./img/our-clients/white-bg.png" alt="">
+                <div class="relative mx-auto flex h-[600px] max-w-page max-md:h-[500px] max-md:w-full">
+                    <div class="absolute left-0 top-0 flex w-full -translate-y-[60%] max-md:hidden">
+                        <img src="./img/our-clients/white-bg.png" alt="" class="max-w-none">
+                        <img src="./img/our-clients/white-bg.png" alt="" class="max-w-none">
                     </div>
-                    <form>
-                        <h1>have any questions?</h1>
-                        <div class="grid-input-clients">
-                            <div class="input-group">
-                                <label for="name-clients">Name</label>
-                                <input type="text" id="name-clients" placeholder="What is your name:">
+                    <form class="absolute left-1/2 top-[10%] z-[1] box-content flex h-[450px] w-[890px] -translate-x-1/2 flex-col items-center justify-around gap-5 bg-dark p-[30px] max-md:top-0 max-md:w-full max-md:items-start">
+                        <h1 class="font-yeseva text-[20px] uppercase text-white max-md:m-auto">have any questions?</h1>
+                        <div class="grid w-[520px] grid-cols-2 gap-10 max-md:flex max-md:w-full max-md:flex-col">
+                            <div class="flex w-full flex-col text-white">
+                                <label for="name-clients" class="font-nunito text-[13px] text-white/50">Name</label>
+                                <input type="text" id="name-clients" class="w-full border-0 border-b border-b-white/15 bg-transparent py-[10px] outline-none placeholder:font-nunito placeholder:text-[14px] placeholder:text-white" placeholder="What is your name:">
                             </div>
 
-                            <div class="input-group">
-                                <label for="phone-clients">Phone</label>
-                                <input type="tel" id="phone-clients" placeholder="Your phone number:">
+                            <div class="flex w-full flex-col text-white">
+                                <label for="phone-clients" class="font-nunito text-[13px] text-white/50">Phone</label>
+                                <input type="tel" id="phone-clients" class="w-full border-0 border-b border-b-white/15 bg-transparent py-[10px] outline-none placeholder:font-nunito placeholder:text-[14px] placeholder:text-white" placeholder="Your phone number:">
                             </div>
-                            <div class="input-group grid-full">
-                                <label for="question-clients">Question</label>
-                                <input type="text" id="question-clients" placeholder="I want to know:">
+                            <div class="flex w-full flex-col text-white col-span-2">
+                                <label for="question-clients" class="font-nunito text-[13px] text-white/50">Question</label>
+                                <input type="text" id="question-clients" class="w-full border-0 border-b border-b-white/15 bg-transparent py-[10px] outline-none placeholder:font-nunito placeholder:text-[14px] placeholder:text-white" placeholder="I want to know:">
                             </div>
                         </div>
-                        <div class="checkBox-clients">
-                            <input type="checkbox" id="checked-clients" checked>
+                        <div class="flex gap-5 font-nunito text-[14px] text-white opacity-90 hover:opacity-100 max-md:my-[10px]">
+                            <input type="checkbox" id="checked-clients" class="accent-gold" checked>
                             <label for="checked-clients">I agree to the processing of personal data</label>
                         </div>
-                        <button type="submit">Submit</button>
+                        <button type="submit" class="cursor-pointer bg-gold px-20 py-5 font-nunito text-[13px] uppercase text-white max-md:mb-[30px] max-md:w-full">Submit</button>
                     </form>
                 </div>
-                <div class="part3">
-                    <h1>Rostov-on-Don, Nansen St., 239 Shopping Center
+                <div class="relative mx-auto flex max-w-page flex-col items-center justify-center gap-[30px] overflow-hidden bg-dark max-md:mb-[50px] max-md:w-full">
+                    <h1 class="max-w-[600px] text-center font-yeseva text-[clamp(18px,1vw,20px)] uppercase text-gold max-md:order-2 max-md:mx-5">Rostov-on-Don, Nansen St., 239 Shopping Center
                         Decorum Tel +7 (928) 768 32 29</h1>
-                    <div class="soc-contacts-clients">
-                        <button>
+                    <div class="flex gap-5 max-md:order-3">
+                        <button class="flex h-[30px] w-[30px] cursor-pointer items-center justify-center rounded-full bg-gold">
                             <svg width="16" height="13" viewBox="0 0 16 13" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M2.15006 0.75H13.3501C14.1201 0.75 14.7501 1.38 14.7501 2.15V10.55C14.7501 11.32 14.1201 11.95 13.3501 11.95H2.15006C1.38006 11.95 0.750065 11.32 0.750065 10.55V2.15C0.750065 1.38 1.38006 0.75 2.15006 0.75Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                             <path d="M14.7501 2.15039L7.75006 7.05039L0.750065 2.15039" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                         </button>
-                        <button>
+                        <button class="flex h-[30px] w-[30px] cursor-pointer items-center justify-center rounded-full bg-gold">
                             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M9.75 0.75H3.75C2.09315 0.75 0.75 2.09315 0.75 3.75V9.75C0.75 11.4069 2.09315 12.75 3.75 12.75H9.75C11.4069 12.75 12.75 11.4069 12.75 9.75V3.75C12.75 2.09315 11.4069 0.75 9.75 0.75Z" stroke="white" stroke-width="1.5"/>
                                 <path d="M9.15002 6.37218C9.22407 6.87153 9.13877 7.38151 8.90627 7.82959C8.67377 8.27767 8.30591 8.64103 7.855 8.86798C7.40408 9.09494 6.89309 9.17394 6.39469 9.09374C5.89629 9.01354 5.43588 8.77823 5.07892 8.42128C4.72197 8.06432 4.48666 7.60391 4.40646 7.10551C4.32626 6.60711 4.40526 6.09612 4.63222 5.64521C4.85917 5.19429 5.22253 4.82643 5.67061 4.59393C6.11869 4.36143 6.62867 4.27613 7.12802 4.35018C7.63737 4.42571 8.10893 4.66306 8.47304 5.02716C8.83714 5.39127 9.07449 5.86283 9.15002 6.37218Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -336,25 +354,25 @@
                         </button>
                     </div>
 
-                    <div class="map-clients">
-                        <img src="./img/our-clients/map.png" alt="">
+                    <div class="relative mb-[50px] h-[470px] w-[930px] overflow-hidden max-md:order-1 max-md:mb-0 max-md:h-[250px] max-md:w-full">
+                        <img src="./img/our-clients/map.png" alt="" class="absolute left-[-20%] z-[3] h-full w-full scale-[2] object-cover grayscale max-md:left-[-100px]">
                     </div>
                 </div>
             </div>
         </section>
     </main>
-    <footer>
-        <div class="header-container">
-            <div class="nav">
-                <a>IC "Repair Design Project"</a>
-                <a>HOME</a>
-                <a>PROJECTS</a>
-                <a>MEASUREMENT</a>
-                <a>TEAM</a>
-                <a>REVIEWS</a>
-                <a>CONTACTS</a>
-                <a>+7 (928) 768-32-39</a>
-                <button>REQUEST A CALL</button>
+    <footer class="flex h-[85px] items-center bg-dark font-nunito uppercase max-md:hidden">
+        <div class="mx-auto w-page">
+            <div class="flex cursor-default items-center justify-around text-[11px]">
+                <a class="cursor-auto text-gold">IC "Repair Design Project"</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">HOME</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">PROJECTS</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">MEASUREMENT</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">TEAM</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">REVIEWS</a>
+                <a class="cursor-pointer text-white hover:text-gold max-md:hidden">CONTACTS</a>
+                <a class="cursor-pointer text-gold underline decoration-gold max-md:text-white max-md:no-underline">+7 (928) 768-32-39</a>
+                <button class="cursor-pointer rounded-[2px] bg-gold px-5 py-3 text-[11px] italic text-white shadow-[0_5px_15px_#E3B87333] max-md:hidden">REQUEST A CALL</button>
             </div>
         </div>
     </footer>

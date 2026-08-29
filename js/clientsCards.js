@@ -23,21 +23,21 @@ const clientsCards = document.getElementById('clients-cards');
 
 if (clientsCards) {
     clientsCards.innerHTML = person.map(item => `
-        <div class="card">
-            <div class="person">
-                <div class="ava">
-                    <img src="${item.url}" alt="">
+        <div class="relative box-content h-[430px] w-[380px] p-[30px] shadow-[0_10px_50px_0_#0000000A]">
+            <div class="mb-[30px] flex items-center gap-5">
+                <div class="relative h-[76px] w-[76px] overflow-hidden">
+                    <img src="${item.url}" alt="" class="absolute h-full w-full rounded-full object-cover">
                 </div> 
-                <h1>${item.name}</h1>
+                <h1 class="w-1/2 text-[18px] text-dark">${item.name}</h1>
             </div>
-            <p>
+            <p class="my-[5px] w-full font-nunito text-[13px] leading-[180%] text-muted">
             I want to thank the guys for their work. We put your shower part in repair. I am very grateful that I referred to the repair as to my own. Great thanks I express the project to Georgia for its professionalism and approach.
             </p>
-            <p>
+            <p class="my-[5px] w-full font-nunito text-[13px] leading-[180%] text-muted">
                 The repair process was turned out in terms, faster than anticipated. Team mobile and professional. Works performed qualitatively without comments. Quality satisfied. Prices democratic. I recommend these masters.
             </p>
-            <div class="magnitude">
-                <div>
+            <div class="absolute bottom-[-5%] left-0 flex h-[55px] w-[300px] justify-center gap-5 bg-gold text-white shadow-[5px_5px_20px_0_#E3B87380]">
+                <div class="flex flex-row items-center justify-center gap-[10px]">
                     <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path fill-rule="evenodd" clip-rule="evenodd" d="M3.13562 0.631872C3.13562 0.42097 3.31385 0.25 3.53372 0.25H32.1968C32.4167 0.25 32.5949 0.42097 32.5949 0.631872V28.2539C32.5949 28.4648 32.4167 28.6358 32.1968 28.6358C31.9769 28.6358 31.7987 28.4648 31.7987 28.2539V1.01374H3.53372C3.31385 1.01374 3.13562 0.842774 3.13562 0.631872Z" fill="white" stroke="white" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
                         <path d="M0.277343 6.55444C0.0742872 6.35139 0.0742859 6.02215 0.277343 5.81909L2.79101 3.30542C2.99409 3.10257 3.32338 3.10243 3.52637 3.30542L6.04004 5.81909C6.24282 6.02209 6.24282 6.35144 6.04004 6.55444C5.83705 6.75743 5.50776 6.75729 5.30469 6.55444L3.67871 4.92944L3.67871 28.8123L2.63867 28.8123L2.63867 4.92847L1.01269 6.55444C0.809648 6.75749 0.480401 6.75747 0.277343 6.55444Z" fill="white" stroke="white" stroke-width="0.25"/>
@@ -50,12 +50,12 @@ if (clientsCards) {
                         <path fill-rule="evenodd" clip-rule="evenodd" d="M32.4793 6.42177C32.6335 6.57601 32.6335 6.82609 32.4793 6.98033L15.891 23.5685C15.7368 23.7228 15.4867 23.7228 15.3325 23.5685C15.1782 23.4143 15.1782 23.1642 15.3325 23.01L31.9207 6.42177C32.0749 6.26753 32.325 6.26753 32.4793 6.42177Z" fill="white" stroke="white" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
                         <path fill-rule="evenodd" clip-rule="evenodd" d="M32.2159 0.497333C32.3702 0.651574 32.3702 0.901647 32.2159 1.05589L9.5717 23.7001C9.41746 23.8544 9.16738 23.8544 9.01314 23.7001C8.8589 23.5459 8.8589 23.2958 9.01314 23.1416L31.6574 0.497333C31.8116 0.343093 32.0617 0.343093 32.2159 0.497333Z" fill="white" stroke="white" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
-                    <h1>${item.m2} m2</h1> 
+                    <h1 class="font-yeseva text-[17px]">${item.m2} m2</h1> 
                 </div>
                 <svg width="1" height="55" viewBox="0 0 1 55" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M0.375002 54.035L0.375 0" stroke="white" stroke-width="0.75"/>
                 </svg>
-                <div>
+                <div class="flex flex-row items-center justify-center gap-[10px]">
                     <svg width="33" height="32" viewBox="0 0 33 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M24.2461 2.19966C23.9833 0.946405 22.8422 0 21.4773 0C21.1653 0 20.9121 0.245812 20.9121 0.549916C20.9121 0.85402 21.1653 1.09983 21.4773 1.09983C22.4121 1.09983 23.1728 1.84002 23.1728 2.74958C23.1728 3.65914 22.4121 4.39933 21.4773 4.39933C21.1653 4.39933 20.9121 4.64514 20.9121 4.94924C20.9121 5.25335 21.1653 5.49916 21.4773 5.49916C22.8416 5.49916 23.9833 4.55275 24.2461 3.2995H31.6507V8.24874H1.13038V3.2995H9.04306H10.7386C11.0506 3.2995 11.3038 3.05368 11.3038 2.74958C11.3038 2.44548 11.0506 2.19966 10.7386 2.19966H9.71225C9.94624 1.56066 10.5679 1.09983 11.3038 1.09983C12.2387 1.09983 12.9994 1.84002 12.9994 2.74958C12.9994 3.65914 12.2387 4.39933 11.3038 4.39933C10.9918 4.39933 10.7386 4.64514 10.7386 4.94924C10.7386 5.25335 10.9918 5.49916 11.3038 5.49916C12.8621 5.49916 14.1298 4.2657 14.1298 2.74958C14.1298 1.23346 12.8621 0 11.3038 0C9.93946 0 8.79777 0.946405 8.53496 2.19966H0V9.34857V31.3452H32.7811V9.34857V2.19966H24.2461ZM31.6507 30.2454H1.13038V9.34857H31.6507V30.2454Z" fill="white"/>
                         <path d="M14.695 1.09983C15.6298 1.09983 16.3906 1.84002 16.3906 2.74958C16.3906 3.65914 15.6298 4.39933 14.695 4.39933C14.383 4.39933 14.1298 4.64514 14.1298 4.94924C14.1298 5.25335 14.383 5.49916 14.695 5.49916C16.2532 5.49916 17.521 4.2657 17.521 2.74958C17.521 1.23346 16.2532 0 14.695 0C14.383 0 14.1298 0.245812 14.1298 0.549916C14.1298 0.85402 14.383 1.09983 14.695 1.09983Z" fill="white"/>
@@ -71,7 +71,7 @@ if (clientsCards) {
                         <path d="M27.6944 18.1475C27.8414 18.1475 27.9883 18.0919 28.0957 17.988C28.2031 17.8835 28.2596 17.7405 28.2596 17.5975C28.2596 17.454 28.2031 17.311 28.0957 17.2071C27.8809 17.0036 27.5023 17.0036 27.2931 17.2071C27.1914 17.311 27.1292 17.454 27.1292 17.5975C27.1292 17.7405 27.1914 17.8835 27.2931 17.988C27.4005 18.0919 27.5475 18.1475 27.6944 18.1475Z" fill="white"/>
                         <path d="M19.2166 25.8459H5.08677C4.77478 25.8459 4.52158 26.0917 4.52158 26.3958C4.52158 26.6999 4.77478 26.9457 5.08677 26.9457H19.2166C19.5285 26.9457 19.7817 26.6999 19.7817 26.3958C19.7817 26.0917 19.5285 25.8459 19.2166 25.8459Z" fill="white"/>
                     </svg>
-                    <h1>${item.days} days</h1>
+                    <h1 class="font-yeseva text-[17px]">${item.days} days</h1>
                 </div>
             </div>
         </div>    
