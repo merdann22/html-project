@@ -19,10 +19,22 @@ if (list) {
     const activeIndex = 0;
 
     list.innerHTML = `
-        <h1>We realize your wildest fantasies</h1>
+        <h1>We realize your<br>wildest fantasies</h1>
         <ul>
             ${allTitle.title.split('\n')
                             .map((list,index)=> 
                                 `<li class="${index === activeIndex ? 'active': ''}">${list}</li>`).join('')} 
         </ul>`;
+
+    list.querySelectorAll('li').forEach(item => {
+
+        item.addEventListener('click', function () {
+
+            list.querySelectorAll('li').forEach(el => el.classList.remove('active'));
+
+            item.classList.add('active');
+
+        });
+
+    });
 }
