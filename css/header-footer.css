@@ -23,6 +23,7 @@ header, footer {
     a {
         color: #ffffff;
         cursor: pointer;
+        text-decoration: none;
     }
 
     a:first-of-type {
