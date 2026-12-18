@@ -1,10 +1,12 @@
+[Открыть демо-версию](https://html-project-two-weld.vercel.app/)
+
 # Repair Design Project
 
 > Адаптивный frontend-сайт для компании, занимающейся дизайном и ремонтом интерьеров.
 
 ## 🚀 Live Demo
 
-🔗 **[Открыть рабочую демо-версию](https://html-project-merdann.vercel.app/)**
+🔗 **[Открыть рабочую демо-версию](https://html-project-two-weld.vercel.app/)**
 
 ## 📌 О проекте
 
